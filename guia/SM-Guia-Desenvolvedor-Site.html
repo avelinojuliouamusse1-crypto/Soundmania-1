@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<title>Sound Mania — Guia Técnico do Website</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm 16mm;
+    @bottom-left { content: "Sound Mania — Guia Técnico e de Gestão do Website v1.0"; font: 8pt Arial, sans-serif; color: #888; }
+    @bottom-right { content: "Página " counter(page) " de " counter(pages); font: 8pt Arial, sans-serif; color: #888; }
+  }
+  @page :first { margin: 0; @bottom-left { content: none } @bottom-right { content: none } }
+  :root { --y:#FBC52C; --yd:#B88A00; --dark:#0E0E0E; --grey:#F5F5F2; --line:#DDD; --mut:#555; }
+  * { box-sizing: border-box; }
+  body { font: 10pt/1.5 "Segoe UI", Arial, sans-serif; color: var(--dark); margin: 0; background:#fff; }
+  h1,h2,h3 { font-family: "Arial Narrow", "Segoe UI", Arial, sans-serif; line-height: 1.15; }
+  h2 { font-size: 20pt; font-weight: 800; text-transform: uppercase; letter-spacing: .01em; margin: 0 0 4mm; padding: 2mm 0; border-bottom: 3px solid var(--y); break-after: avoid; }
+  h2 .n { display:inline-block; background: var(--y); color: var(--dark); padding: 0 2.2mm; margin-right: 3mm; }
+  h3 { font-size: 13pt; margin: 6mm 0 2mm; break-after: avoid; }
+  h4 { font-size: 10pt; margin: 4mm 0 1mm; text-transform: uppercase; letter-spacing: .05em; color: var(--yd); break-after: avoid; }
+  p { margin: 0 0 2.5mm; }
+  ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  section.chap { break-before: page; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9pt; }
+  th { background: var(--dark); color: #fff; text-align: left; padding: 1.8mm 2mm; font-weight: 600; }
+  td { border-bottom: 1px solid var(--line); padding: 1.5mm 2mm; vertical-align: top; }
+  tr { break-inside: avoid; }
+  tr:nth-child(even) td { background: #FAFAF7; }
+  td.area { background: var(--y) !important; font-weight: 800; text-transform: uppercase; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 8.6pt; background: #F1F1F1; padding: 0 1mm; border-radius: 1mm; }
+  pre { font-family: Consolas, monospace; font-size: 8.2pt; background: var(--dark); color: #EEE; padding: 3mm 4mm; border-radius: 2mm; white-space: pre-wrap; break-inside: avoid; border-left: 4px solid var(--y); }
+  .fill { background: #FFF3B0; border: 1px dashed #C9A400; padding: 0 1.2mm; border-radius: 1mm; font-weight: 600; color: #6B5200; }
+  .note { border-left: 4px solid var(--y); background: #FFF9E3; padding: 3mm 4mm; margin: 3mm 0 4mm; break-inside: avoid; }
+  .warn { border-left: 4px solid #D93025; background: #FDEEEE; padding: 3mm 4mm; margin: 3mm 0 4mm; break-inside: avoid; }
+  .ok { border-left: 4px solid #1E8E3E; background: #EEF8F0; padding: 3mm 4mm; margin: 3mm 0 4mm; break-inside: avoid; }
+  .must { color: #C62828; font-weight: 800; }
+  .tag { display:inline-block; font-size: 7.5pt; font-weight: 700; padding: .3mm 1.6mm; border-radius: 3mm; background: var(--dark); color:#fff; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .card { border: 1px solid var(--line); border-top: 3px solid var(--y); border-radius: 2mm; padding: 3mm 4mm; break-inside: avoid; }
+  .small { font-size: 8.5pt; color: var(--mut); }
+  .cover { height: 297mm; background: var(--dark); color: #fff; position: relative; padding: 28mm 22mm; overflow: hidden; }
+  .cover .tri { position:absolute; right:-60mm; bottom:-60mm; width: 120mm; height: 120mm; background: var(--y); transform: rotate(45deg); }
+  .cover .logo { display:inline-grid; grid-template-columns: repeat(5, 11mm); gap: 1.2mm; margin-bottom: 2mm; }
+  .cover .logo span { height: 11mm; display:grid; place-items:center; font: 800 18pt Arial, sans-serif; }
+  .cover .l1 span { background: var(--y); color: var(--dark); }
+  .cover .l2 span { background: #fff; color: var(--dark); }
+  .cover .sub { font-size: 9.5pt; letter-spacing: .22em; text-transform: uppercase; color: #BBB; margin: 4mm 0 34mm; }
+  .cover h1 { font-size: 34pt; text-transform: uppercase; margin: 0 0 6mm; max-width: 150mm; position: relative; }
+  .cover h1 em { font-style: normal; color: var(--y); }
+  .cover .lead { font-size: 12.5pt; color: #DDD; max-width: 135mm; position: relative; }
+  .cover .meta { position: absolute; bottom: 24mm; left: 22mm; width: 95mm; font-size: 9.5pt; color: #BBB; border-top: 1px solid #444; padding-top: 5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .cover .meta b { color: #fff; display: block; }
+  .wf { border: 1px solid #BBB; border-radius: 2mm; padding: 2mm; background: #FAFAFA; font-size: 8pt; break-inside: avoid; }
+  .wf div { border: 1px dashed #AAA; border-radius: 1.5mm; padding: 1.4mm 2mm; margin-bottom: 1.4mm; background: #fff; }
+  .wf .h { background: var(--dark); color: #fff; border-style: solid; }
+  .wf .y { background: #FFF3C4; border-color: var(--yd); }
+  .wf .row { display: grid; gap: 1.4mm; border: none; padding: 0; background: none; margin-bottom: 1.4mm; }
+  .wf .row > div { margin: 0; }
+  .toc { columns: 2; column-gap: 8mm; font-size: 10pt; }
+  .toc div { break-inside: avoid; padding: 1mm 0; border-bottom: 1px dotted #CCC; }
+  .toc b { display: inline-block; width: 8mm; color: var(--yd); }
+  .tight table { font-size: 8.4pt; } .tight td { padding: 1.05mm 2mm; } .tight li { margin-bottom: .6mm; }
+  .flow { display:flex; gap: 2mm; align-items: stretch; margin: 3mm 0; break-inside: avoid; }
+  .flow div { flex:1; border: 1px solid var(--line); border-radius: 2mm; padding: 2mm; font-size: 8.5pt; text-align:center; }
+  .flow div b { display:block; background: var(--y); margin: -2mm -2mm 1.5mm; padding: 1mm; border-radius: 2mm 2mm 0 0; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="tri"></div>
+  <div class="logo l1"><span>S</span><span>O</span><span>U</span><span>N</span><span>D</span></div><br>
+  <div class="logo l2"><span>M</span><span>A</span><span>N</span><span>I</span><span>A</span></div>
+  <div class="sub">Four sound sense at less expense · Desde 2003</div>
+  <h1>Guia técnico e de gestão do <em>website</em></h1>
+  <p class="lead">Website institucional, catálogo profissional e sistema de cotações: Protecção e Segurança, Construção, Mobiliário e Escritório, Eletrodomésticos, Som e Áudio e Serviços Eléctricos.</p>
+  <div class="meta">
+    <div><b>Versão</b>1.0 — 28 Nov 2026</div>
+    <div><b>Domínio</b>soundmania.co.mz</div>
+    <div><b>Destinatário</b>Desenvolvedor / agência</div>
+    <div><b>Base</b>Catálogo Profissional (96 pág.)</div>
+  </div>
+</div>
+
+<section class="chap">
+  <h2>Índice</h2>
+  <div class="toc">
+    <div><b>0</b>Como ler este guia</div>
+    <div><b>1</b>Resumo do projecto</div>
+    <div><b>2</b>Regras obrigatórias</div>
+    <div><b>3</b>Diagnóstico do site actual</div>
+    <div><b>4</b>Identidade visual</div>
+    <div><b>5</b>Mapa do site</div>
+    <div><b>6</b>Componentes globais</div>
+    <div><b>7</b>Catálogo: estrutura e conteúdos</div>
+    <div><b>8</b>Página a página</div>
+    <div><b>9</b>Lista de cotação e formulários</div>
+    <div><b>10</b>WhatsApp, Facebook e Instagram</div>
+    <div><b>11</b>Arquitectura técnica</div>
+    <div><b>12</b>Gestão de conteúdos pela empresa</div>
+    <div><b>13</b>Segurança</div>
+    <div><b>14</b>Desempenho, SEO, idiomas, acessibilidade</div>
+    <div><b>15</b>Relatórios e analítica</div>
+    <div><b>16</b>Alojamento, domínio, email, cópias</div>
+    <div><b>17</b>Plano de trabalho passo a passo</div>
+    <div><b>18</b>Entregáveis e aceitação</div>
+    <div><b>19</b>Manutenção a longo prazo</div>
+    <div><b>20</b>Conteúdos a preencher</div>
+  </div>
+
+  <h3>0. Como ler este guia</h3>
+  <p>Este guia diz <b>o que</b> o site deve fazer, <b>como</b> deve ser construído e <b>o que</b> deve ser entregue à Sound Mania (SM). Siga os capítulos pela ordem do capítulo 17.</p>
+  <ul>
+    <li><span class="must">OBRIGATÓRIO</span>: sem isto o trabalho não é aceite.</li>
+    <li><span class="tag">Recomendado</span>: boa prática; qualquer alternativa deve ser justificada por escrito.</li>
+    <li><span class="fill">[A PREENCHER]</span>: informação que a SM ainda vai fornecer. Deixar o espaço pronto e editável; nunca inventar.</li>
+  </ul>
+  <div class="note"><b>Fonte de verdade:</b> o <b>Catálogo Profissional</b> (PDF, 96 páginas). O site deve <b>reflectir o catálogo</b>: as mesmas áreas, subcategorias, nomes e imagens. Quando o catálogo mudar, o site muda.</div>
+</section>
+
+<section class="chap">
+  <h2><span class="n">1</span>Resumo do projecto</h2>
+  <h3>1.1 Quem é a Sound Mania</h3>
+  <p>A Sound Mania (SM) é uma divisão da Sound Mania Southern Africa, estabelecida em <b>Maputo em 2003</b>. Começou com eletrodomésticos, acessórios automóveis e equipamento de som, com preço competitivo e qualidade consistente. Apoia <b>instituições governamentais, ONGs e grandes projectos</b>, fornece em <b>contrato B2B</b> e vende directamente nas suas <b>duas lojas</b> em Maputo. Presta serviços de <b>montagem, manutenção e entrega</b> (grátis até 20 km). Com parceiros sul-africanos (incluindo a <b>Charlton Electrical</b>) oferece materiais industriais, alta tecnologia e serviços eléctricos.</p>
+  <p class="small">Lemas: “Four sound sense at less expense” · “O seu parceiro estratégico, cada vez mais próximo de ti”.</p>
+
+  <h3>1.2 Objectivos do site (por ordem)</h3>
+  <ol>
+    <li><b>Gerar pedidos de cotação</b>, sobretudo <b>pedidos com vários artigos</b> (procurement), através da Lista de Cotação (capítulo 9).</li>
+    <li><b>Mostrar o catálogo completo</b> de forma fácil de navegar, apesar de ter ~75 subcategorias.</li>
+    <li><b>Dar confiança</b>: desde 2003, clientes institucionais, 2 lojas, parceria sul-africana, documentação.</li>
+    <li><b>Lançar a área de Serviços Eléctricos</b> (nova) com pedido de visita técnica.</li>
+  </ol>
+  <div class="warn"><b>O site NÃO é uma loja online.</b> Sem preços públicos, carrinho de pagamento, contas de cliente ou stock. Remover do site actual todas as promessas de loja: “trocas e devoluções”, “compras seguras”, “várias formas de pagamento”, “A partir de X MZN”.</div>
+
+  <h3>1.3 Públicos</h3>
+  <table>
+    <tr><th style="width:28%">Público</th><th>Procura</th><th style="width:30%">Acção principal</th></tr>
+    <tr><td>Governo, polícia, segurança privada, ONGs</td><td>Fardamento, coletes, EPI, rádios, equipamento de campo, mobiliário em volume</td><td>Lista de cotação com quantidades</td></tr>
+    <tr><td>Empresas, obras, indústria</td><td>Ferramentas, geradores, andaimes, escritório, informática</td><td>Lista de cotação / WhatsApp</td></tr>
+    <tr><td>Eventos, igrejas, DJs, bares</td><td>Som profissional, line array, mesas, colunas</td><td>WhatsApp / cotação de sistema</td></tr>
+    <tr><td>Famílias</td><td>Eletrodomésticos, TV, som doméstico, ar condicionado</td><td>WhatsApp / visita à loja</td></tr>
+    <tr><td>Casas, comércio, indústria (energia)</td><td>Instalações, solar, inversores, quadros</td><td>Pedido de visita técnica</td></tr>
+  </table>
+
+  <h3>1.4 Relação com a Matola Quick Service (MQS)</h3>
+  <div class="note">Os textos institucionais da SM e da MQS são hoje quase iguais (2003, eletrodomésticos, auto, som). <b>Os dois sites não podem publicar o mesmo texto</b> (o Google penaliza conteúdo duplicado). Posicionamento proposto: <b>SM = fornecimento em volume B2B + som profissional + serviços eléctricos</b>; <b>MQS = soluções por medida (interiores, logística, peças)</b>. Cada site tem uma ligação discreta para o outro no rodapé (“Empresa do grupo”). <span class="fill">[A PREENCHER: confirmar relação entre as empresas]</span></div>
+</section>
+
+<section class="chap">
+  <h2><span class="n">2</span>Regras obrigatórias</h2>
+  <p>A SM quer um site que funcione <b>muitos anos sem stress</b>, que <b>qualquer funcionário consiga actualizar</b> e que <b>qualquer outro desenvolvedor</b> consiga manter.</p>
+  <h3>2.1 Propriedade e entrega</h3>
+  <ol>
+    <li><span class="must">OBRIGATÓRIO</span> Todo o código (tema, plugin próprio, scripts) é da SM e é entregue num repositório Git em conta da SM.</li>
+    <li><span class="must">OBRIGATÓRIO</span> Domínio, alojamento, email, Google, Meta e licenças ficam <b>em nome e com email da SM</b>. O desenvolvedor só tem acesso de utilizador.</li>
+    <li><span class="must">OBRIGATÓRIO</span> Palavras-passe entregues num cofre (ex.: Bitwarden da empresa), nunca por email ou WhatsApp.</li>
+    <li><span class="must">OBRIGATÓRIO</span> Documentação completa (capítulo 18). Nada fica “só na cabeça” do desenvolvedor.</li>
+  </ol>
+  <h3>2.2 Minimalismo</h3>
+  <ol>
+    <li>Tecnologia padrão e documentada: <b>WordPress + tema próprio leve + plugin próprio</b> (capítulo 11).</li>
+    <li><span class="must">PROIBIDO</span> construtores visuais pesados (Elementor, Divi, WPBakery, Avada), temas com “dezenas de demos”, frameworks JS no front-end (React, Vue, Next.js) e sliders pesados.</li>
+    <li><b>Máximo 10 plugins</b>, da lista aprovada (11.4). Plugin extra só com aprovação escrita da SM.</li>
+    <li>Código simples, comentado, sem ofuscação. Cada funcionalidade pode ser desligada sem partir o resto.</li>
+  </ol>
+  <h3>2.3 Facilidade de gestão</h3>
+  <ol>
+    <li>Tudo o que é visível (textos, imagens, contactos, emails de notificação, WhatsApp, redes) é editável no painel <b>sem código</b>.</li>
+    <li>Um funcionário sem formação técnica deve conseguir em <b>menos de 10 minutos</b>: adicionar um artigo a uma subcategoria, criar uma subcategoria, publicar uma promoção, trocar um email de notificação e exportar as cotações do mês.</li>
+  </ol>
+</section>
+
+<section class="chap">
+  <h2><span class="n">3</span>Diagnóstico do site actual</h2>
+  <p class="small">Analisado: soundmania.meusalon.online/pt (e o protótipo sound-mania.vercel.app), em 28 Nov 2026.</p>
+  <table>
+    <tr><th style="width:4%">#</th><th style="width:38%">Problema</th><th>Correcção obrigatória</th></tr>
+    <tr><td>1</td><td>Email <code>soundmania@tdm.co.mz</code>; WhatsApp e telefone <b>86 311 8610</b>; links de Facebook/Instagram vazios.</td><td>Usar os contactos do capítulo 6.5. WhatsApp e telefones correctos. Links reais das redes ou esconder o ícone até existirem.</td></tr>
+    <tr><td>2</td><td>Promessas de loja online (trocas e devoluções, pagamentos, “compras seguras”, “a partir de X MZN”).</td><td>Remover. Substituir por: “Cotação em 24h úteis”, “Fornecimento em volume”, “Entrega grátis até 20 km”, “Montagem e manutenção”.</td></tr>
+    <tr><td>3</td><td>Só ~31 produtos; o catálogo tem ~75 subcategorias e ~550 imagens.</td><td>Publicar <b>todas</b> as subcategorias com imagens (capítulo 7).</td></tr>
+    <tr><td>4</td><td>Hero só com polícia/segurança: quem procura som acha que entrou no site errado.</td><td>Hero com 4 diapositivos por público (Instituições, Som e eventos, Casa, Construção e energia).</td></tr>
+    <tr><td>5</td><td>Formulário genérico (nome, telefone, email, mensagem); sem referência; um só email.</td><td>Lista de Cotação com artigos e quantidades, referência <code>SM-AAAA-NNNNN</code>, envio para os 2 emails (capítulo 9).</td></tr>
+    <tr><td>6</td><td>Sem Serviços Eléctricos.</td><td>Nova área 06 e página própria (capítulo 8.5).</td></tr>
+    <tr><td>7</td><td>Todas as páginas com o título “Sound Mania”; blog com 1 artigo.</td><td>Título e descrição únicos por página; blog só se houver quem publique (senão, “Destaques”).</td></tr>
+    <tr><td>8</td><td>Só uma loja visível.</td><td>Mostrar as <b>2 lojas</b> com mapa, telefone e horário.</td></tr>
+  </table>
+</section>
+
+<section class="chap">
+  <h2><span class="n">4</span>Identidade visual</h2>
+  <p>Seguir o Catálogo Profissional: <b>amarelo e preto</b>, formas diagonais, títulos em maiúsculas condensadas, fotografias de produto em fundo branco. Estilo <b>minimalista e arrumado</b>: muito espaço em branco, porque há muitas categorias.</p>
+  <h3>4.1 Cores (definidas uma só vez em <code>theme.json</code>)</h3>
+  <table>
+    <tr><th>Nome</th><th>Valor</th><th>Uso</th></tr>
+    <tr><td>Amarelo SM</td><td><code>#FBC52C</code></td><td>Botões principais, faixas, números, destaques <span class="fill">[A PREENCHER: confirmar no manual de marca]</span></td></tr>
+    <tr><td>Preto SM</td><td><code>#0E0E0E</code></td><td>Cabeçalho, rodapé, texto, botões secundários</td></tr>
+    <tr><td>Amarelo escuro</td><td><code>#B88A00</code></td><td>Texto de destaque sobre branco (o amarelo puro não tem contraste para texto)</td></tr>
+    <tr><td>Cinza claro</td><td><code>#F5F5F2</code></td><td>Fundo alternado de secções</td></tr>
+    <tr><td>Verde WhatsApp</td><td><code>#25D366</code></td><td>Só nos botões de WhatsApp</td></tr>
+  </table>
+  <div class="note"><b>Regra de contraste:</b> texto preto sobre amarelo; texto branco sobre preto; nunca texto amarelo sobre branco.</div>
+  <h3>4.2 Tipografia (alojada no servidor, não no Google)</h3>
+  <ul>
+    <li>Títulos: <b>Barlow Condensed</b> 600/700, maiúsculas (próxima do catálogo).</li>
+    <li>Texto e botões: <b>Inter</b> 400/600/700.</li>
+    <li>Logótipo: sempre a imagem oficial (SVG) das letras em quadrados; nunca recriar com texto.</li>
+  </ul>
+  <h3>4.3 Componentes de estilo</h3>
+  <ul>
+    <li><b>Botões rectangulares</b> (cantos de 4 px, como no site original), nunca ovais; cartões com cantos de 8–14 px; sombras suaves; diagonal amarela como elemento gráfico.</li>
+    <li>Cartões de produto: fundo branco, imagem com <code>object-fit: contain</code>, título curto em 1–2 linhas e um <b>pequeno círculo de selecção no canto superior direito da foto</b> (+). Ao clicar, o círculo fica amarelo com ✓ (seleccionado); novo clique remove. Sem botões largos repetidos na grelha.</li>
+    <li>Numeração das áreas “01 … 06” como no catálogo.</li>
+    <li>Ícones de linha simples (SVG), uma só família.</li>
+  </ul>
+</section>
+
+<section class="chap">
+  <h2><span class="n">5</span>Mapa do site</h2>
+<pre>/                         Início
+/catalogo/                Catálogo (as 6 áreas + pesquisa)
+  /protecao-seguranca/    01 Protecção e Segurança  (14 subcategorias)
+  /construcao/            02 Construção e Equipamentos (6)
+  /escritorio/            03 Mobiliário, Escritório e Informática (12)
+  /eletrodomesticos/      04 Eletrodomésticos (17)
+  /som-audio/             05 Som e Áudio (17)
+/servicos-electricos/     06 Serviços Eléctricos (Charlton Electrical)
+/lista-de-cotacao/        Lista de cotação (artigos escolhidos + formulário)
+/sobre/                   Sobre nós · missão · visão · serviços · 2 lojas
+/clientes-projectos/      Clientes, projectos e fornecimentos
+/destaques/               Promoções, novidades e eventos
+/contacto/                Contactos, 2 lojas, mapas, formulário geral
+/privacidade/             Privacidade, cookies e termos
+/en/...                   Versão inglesa (mesma estrutura)</pre>
+  <div class="note"><b>Subcategorias não são páginas separadas</b> (evita 75 páginas finas). Cada área é <b>uma página longa</b> com secções por subcategoria e âncoras: <code>/som-audio/#line-array</code>. Uma barra de atalhos fixa leva directamente a cada subcategoria. <span class="tag">Recomendado</span> No futuro, subcategorias com muito conteúdo podem ganhar página própria.</div>
+</section>
+
+<section class="chap">
+  <h2><span class="n">6</span>Componentes globais</h2>
+  <h3>6.1 Cabeçalho</h3>
+  <ul>
+    <li>Logótipo · Início · <b>Catálogo</b> (mega-menu com as 6 áreas e as respectivas subcategorias em colunas) · Serviços Eléctricos · Sobre · Destaques · Contacto.</li>
+    <li><b>Pesquisa</b> (ícone lupa): procura em nomes de áreas, subcategorias e artigos; resultados instantâneos.</li>
+    <li><b>Lista de cotação</b> (ícone + contador): mostra quantos artigos o visitante juntou.</li>
+    <li>Botão amarelo “Pedir cotação” e selector PT/EN.</li>
+    <li>Menu “Catálogo” <b>só abre com clique</b> (nunca ao passar o rato): mostra as 6 áreas e cada área tem uma <b>seta</b> que abre as suas subcategorias (acordeão). Igual no telemóvel.</li>
+    <li>No lugar do botão do cabeçalho fica a <b>escolha de língua com bandeiras</b>: PT 🇲🇿 (bandeira de Moçambique) e EN 🇬🇧 (bandeira do Reino Unido). Sem faixa preta de contactos no topo.</li>
+  </ul>
+  <h3>6.2 Botão WhatsApp flutuante</h3>
+  <p>Em todas as páginas, canto inferior direito, com mensagem pré-escrita conforme a página (capítulo 10).</p>
+  <h3>6.3 Barra de confiança (abaixo do hero e no rodapé)</h3>
+  <p>“Entregas rápidas — Moçambique e África do Sul” · “Compras seguras — proposta escrita e factura oficial” · “Atendimento personalizado — equipa dedicada do pedido à entrega” · “Montagem e manutenção — pela nossa equipa técnica”, cada um com o seu ícone.</p>
+  <h3>6.4 Rodapé</h3>
+  <p>Logótipo e lema · 6 áreas · Empresa (Sobre, Clientes, Destaques, Catálogo PDF) · <b>2 lojas</b> com telefones · emails · redes · horário · links legais · “Empresa do grupo: Matola Quick Service”.</p>
+  <h3>6.5 Contactos oficiais (usar exactamente)</h3>
+  <table>
+    <tr><th style="width:30%">Campo</th><th>Valor</th></tr>
+    <tr><td>Telefone / celular</td><td>+258 84 311 8610 · <b>+258 86 311 8670</b></td></tr>
+    <tr><td>WhatsApp</td><td>+258 86 311 8670 <span class="fill">[A PREENCHER: confirmar número de WhatsApp]</span></td></tr>
+    <tr><td>Emails</td><td><b>sm@soundmania.co.mz</b> · <b>amustaque@soundmania.co.mz</b> (Direcção de Desenvolvimento de Negócios)</td></tr>
+    <tr><td>Loja 1</td><td>Av. Joaquim Chissano, nº 831, Maputo · Telefax +258 21 417 672</td></tr>
+    <tr><td>Loja 2</td><td>Av. Guerra Popular, nº 1498, Maputo · Telefax +258 21 302 447</td></tr>
+    <tr><td>Horário</td><td>Segunda a sexta 8h–17h · Sábado 8h–12h</td></tr>
+    <tr><td>Redes sociais</td><td>Facebook, Instagram, LinkedIn, TikTok e WhatsApp <span class="fill">[A PREENCHER: links das páginas]</span></td></tr>
+  </table>
+  <div class="warn">O número <b>86 311 8610</b> (catálogo e site actual) é substituído por <b>86 311 8670</b>. O email <code>soundmania@tdm.co.mz</code> deixa de ser usado.</div>
+</section>
+
+<section class="chap">
+  <h2><span class="n">7</span>Catálogo: estrutura e conteúdos</h2>
+  <h3>7.1 Modelo de dados</h3>
+  <div class="flow"><div><b>Área</b>6 áreas (01–06), cada uma com imagem de capa e texto curto</div><div><b>Subcategoria</b>nome PT/EN, descrição de 1–2 frases, ordem, página do catálogo</div><div><b>Artigo (imagem)</b>imagem WebP, título curto PT/EN, nota opcional (marca, capacidade)</div></div>
+  <p>No WordPress: tipo de conteúdo <code>sm_artigo</code> + taxonomia hierárquica <code>sm_categoria</code> (Área → Subcategoria). Campos: título PT/EN, imagem, nota, ordem, “destaque na home” (sim/não).</p>
+  <h3>7.2 Regras para imagens</h3>
+  <ol>
+    <li>Extrair as imagens do catálogo; <b>eliminar repetidas</b> (comparação por hash) e banners de capítulo.</li>
+    <li>Uma imagem por artigo, fundo branco, recorte limpo, <b>WebP</b>, 800 px no lado maior (miniatura 400 px), &lt; 120 KB.</li>
+    <li>Nome de ficheiro descritivo: <code>som-line-array-01.webp</code>. Texto alternativo = título do artigo.</li>
+    <li>Cada imagem leva um <b>título curto</b> (2–5 palavras), ex.: “Colete táctico modular”, “Gerador a diesel silencioso”.</li>
+    <li>Imagens de marcas (Samsung, LG, JBL…) só como produto vendido; não usar logótipos de marcas sem autorização.</li>
+  </ol>
+  <h3>7.3 Subcategorias (espelho do catálogo)</h3>
+  <table>
+    <tr><th style="width:36%">Subcategoria</th><th style="width:7%">Pág.</th><th>Descrição curta (modelo)</th></tr>
+    <tr><td colspan="3" class="area">01 Protecção e Segurança</td></tr>
+    <tr><td>Uniformes e equipamentos tácticos</td><td>9</td><td>Fardamento operacional para segurança pública e privada.</td></tr>
+    <tr><td>Uniformes de segurança</td><td>10</td><td>Casacos, coletes e camisolas com identificação “Security”.</td></tr>
+    <tr><td>Fardamento e uniformes</td><td>11</td><td>Fardas de trabalho e de serviço, várias cores e tamanhos.</td></tr>
+    <tr><td>Equipamento de protecção individual (EPI)</td><td>12–14</td><td>Fatos-macaco, refletores, bombeiro, calçado, luvas, óculos e protecção auditiva.</td></tr>
+    <tr><td>Cintos, luvas e equipamento integral</td><td>15</td><td>Fardamento camuflado completo e acessórios de cintura.</td></tr>
+    <tr><td>Pastas e bolsas tácticas</td><td>16</td><td>Mochilas, bolsas modulares, cantis e facas.</td></tr>
+    <tr><td>Capacetes, chapéus e protecção de cabeça</td><td>17</td><td>Capacetes, bonés tácticos, luvas, cintos, joelheiras e bastões.</td></tr>
+    <tr><td>Coletes tácticos e balísticos · capas de chuva</td><td>18</td><td>Coletes modulares e balísticos; ponchos impermeáveis.</td></tr>
+    <tr><td>Máscaras, rádios e lanternas</td><td>19</td><td>Máscaras de protecção, rádios portáteis e lanternas tácticas.</td></tr>
+    <tr><td>Redes mosquiteiras e bases de cama</td><td>20</td><td>Equipamento de campo para acampamentos e operações.</td></tr>
+    <tr><td>Botas tácticas</td><td>21</td><td>Botas de combate e de trabalho, cano alto e médio.</td></tr>
+    <tr><td>Utensílios e fogões de campo</td><td>22</td><td>Panelas industriais, marmitas, canecas e fogões a gás.</td></tr>
+    <tr><td colspan="3" class="area">02 Construção e Equipamentos</td></tr>
+    <tr><td>Ferramentas manuais e alvenaria</td><td>25</td><td>Carrinhos de mão, pás, enxadas, colheres e níveis.</td></tr>
+    <tr><td>Acessórios e ferramentas de segurança</td><td>26</td><td>Fitas métricas, alicates, mangueiras, baldes e protecção.</td></tr>
+    <tr><td>Segurança e armazenamento industrial</td><td>27</td><td>Bidões, contentores IBC, capacetes, botas e refletores.</td></tr>
+    <tr><td>Ferramentas eléctricas e industriais</td><td>28</td><td>Berbequins, rebarbadoras, martelos demolidores, soldadura, lavadoras.</td></tr>
+    <tr><td>Geradores e energia</td><td>29</td><td>Geradores a gasolina e diesel, insonorizados e de reboque.</td></tr>
+    <tr><td>Andaimes e equipamento de acesso</td><td>30</td><td>Andaimes, escadotes e escadas extensíveis.</td></tr>
+    <tr><td colspan="3" class="area">03 Mobiliário, Escritório e Informática</td></tr>
+    <tr><td>Secretárias executivas e postos de trabalho</td><td>33</td><td>Secretárias de direcção, operativas e em L.</td></tr>
+    <tr><td>Cadeiras de escritório</td><td>34</td><td>Cadeiras de direcção, operativas e de visita.</td></tr>
+    <tr><td>Arquivo e armazenamento</td><td>35</td><td>Armários, estantes e arquivadores.</td></tr>
+    <tr><td>Mesas de reunião</td><td>36</td><td>Mesas de reunião e conferência, várias dimensões.</td></tr>
+    <tr><td>Recepção e lounge</td><td>37</td><td>Balcões de recepção e sofás de espera.</td></tr>
+    <tr><td>Armários metálicos e cofres</td><td>38</td><td>Cacifos, armários metálicos e cofres de segurança.</td></tr>
+    <tr><td>Acessórios de escritório</td><td>39</td><td>Pastas, organizadores, candeeiros, quadros e consumíveis.</td></tr>
+    <tr><td>Impressão e documentos</td><td>40</td><td>Impressoras, multifunções e fotocopiadoras.</td></tr>
+    <tr><td>Computadores desktop</td><td>41</td><td>Desktops e all-in-one para escritório.</td></tr>
+    <tr><td>Portáteis</td><td>42</td><td>Core i3, i5 e i7, SSD, ecrã Full HD.</td></tr>
+    <tr><td>Monitores e acessórios</td><td>43</td><td>Monitores, teclados e ratos.</td></tr>
+    <tr><td>Rede, áudio e vídeo</td><td>44</td><td>Colunas, webcams, projectores e routers.</td></tr>
+  </table>
+  <table>
+    <tr><th style="width:36%">Subcategoria</th><th style="width:7%">Pág.</th><th>Descrição curta (modelo)</th></tr>
+    <tr><td colspan="3" class="area">04 Eletrodomésticos</td></tr>
+    <tr><td>Refrigeração</td><td>47–48</td><td>Frigoríficos, side-by-side e arcas congeladoras.</td></tr>
+    <tr><td>Placas a gás e eléctricas</td><td>49</td><td>Placas de encastrar a gás, vitrocerâmicas e indução.</td></tr>
+    <tr><td>Fogões a gás e mistos</td><td>50</td><td>Fogões de 4 a 6 bocas com forno.</td></tr>
+    <tr><td>Fornos</td><td>51</td><td>Fornos de encastrar eléctricos e multifunções.</td></tr>
+    <tr><td>Micro-ondas</td><td>52</td><td>De bancada e de encastrar.</td></tr>
+    <tr><td>Pequenos eletrodomésticos</td><td>53–54</td><td>Liquidificadores, batedeiras e varinhas.</td></tr>
+    <tr><td>Máquinas de café</td><td>55</td><td>Expresso e de filtro.</td></tr>
+    <tr><td>Torradeiras</td><td>56</td><td>Torradeiras e sanduicheiras.</td></tr>
+    <tr><td>Chaleiras eléctricas</td><td>57</td><td>Chaleiras e aquecedores de água.</td></tr>
+    <tr><td>Cubas de cozinha</td><td>58</td><td>Lava-loiças em inox e granito.</td></tr>
+    <tr><td>Máquinas de lavar loiça</td><td>59</td><td>De encastrar e livre instalação.</td></tr>
+    <tr><td>Máquinas de lavar roupa</td><td>60</td><td>Carga frontal e superior, lavar e secar.</td></tr>
+    <tr><td>Aspiradores e limpeza</td><td>61</td><td>Aspiradores de trenó e verticais.</td></tr>
+    <tr><td>Ferros eléctricos</td><td>62</td><td>Ferros a vapor e secos.</td></tr>
+    <tr><td>Ar condicionado</td><td>63–65</td><td>Split, cassete, coluna e portáteis.</td></tr>
+    <tr><td>Ventoinhas e climatizadores</td><td>66</td><td>De pé, parede, mesa e climatizadores.</td></tr>
+    <tr><td>Smart TV</td><td>67–68</td><td>Televisores Smart de 32 a 75 polegadas.</td></tr>
+    <tr><td colspan="3" class="area">05 Som e Áudio</td></tr>
+    <tr><td>Colunas activas</td><td>71</td><td>Colunas amplificadas para eventos e instalação.</td></tr>
+    <tr><td>Colunas portáteis de sonorização</td><td>72</td><td>Colunas PA portáteis com bateria.</td></tr>
+    <tr><td>Colunas PA profissionais</td><td>73</td><td>Colunas passivas e activas de alta potência.</td></tr>
+    <tr><td>Monitores de palco</td><td>74</td><td>Retornos para músicos e oradores.</td></tr>
+    <tr><td>Sistemas portáteis de sonorização</td><td>75–76</td><td>Kits completos com colunas, mesa e microfones.</td></tr>
+    <tr><td>Reforço sonoro profissional</td><td>77</td><td>Sistemas para salas, igrejas e auditórios.</td></tr>
+    <tr><td>Som para eventos ao vivo</td><td>78</td><td>Soluções completas para concertos e festas.</td></tr>
+    <tr><td>Line array</td><td>79–80</td><td>Sistemas line array para grandes eventos.</td></tr>
+    <tr><td>Mesas de mistura e amplificadores</td><td>81</td><td>Mesas analógicas e digitais, amplificadores de potência.</td></tr>
+    <tr><td>Subwoofers profissionais</td><td>82</td><td>Graves potentes para eventos e instalação.</td></tr>
+    <tr><td>Som automóvel</td><td>83</td><td>Amplificadores e componentes para viaturas.</td></tr>
+    <tr><td>Colunas Bluetooth de festa</td><td>84–85</td><td>Colunas com luzes LED e karaoke.</td></tr>
+    <tr><td>Colunas Bluetooth portáteis</td><td>86</td><td>Compactas, resistentes à água.</td></tr>
+    <tr><td>Áudio residencial</td><td>87</td><td>Micro e mini sistemas de som.</td></tr>
+    <tr><td>Home theater</td><td>88, 90</td><td>Sistemas 5.1 e colunas de torre.</td></tr>
+    <tr><td>Soundbars</td><td>89</td><td>Barras de som com subwoofer.</td></tr>
+    <tr><td colspan="3" class="area">06 Serviços Eléctricos (Charlton Electrical)</td></tr>
+    <tr><td>Instalações e serviços eléctricos</td><td>93</td><td>Instalações gerais, alterações, certificados (COC), emergência e manutenção.</td></tr>
+    <tr><td>Energia solar</td><td>93, 95</td><td>Projecto, instalação e manutenção; inversores e baterias.</td></tr>
+    <tr><td>Equipamento eléctrico</td><td>94</td><td>Contadores inteligentes, cabos, quadros, disjuntores, transformadores, protecção contra surtos.</td></tr>
+    <tr><td>Iluminação, automação e cercas eléctricas</td><td>93, 95</td><td>Iluminação industrial e residencial, automação, cercas eléctricas certificadas.</td></tr>
+  </table>
+  <p class="small">Os nomes seguem o catálogo; os títulos de cada imagem são definidos na fase de conteúdos e validados pela SM.</p>
+</section>
+
+<section class="chap">
+  <h2><span class="n">8</span>Página a página</h2>
+  <h3>8.1 Início</h3>
+  <div class="grid2">
+  <div class="wf">
+    <div class="h">Cabeçalho · Catálogo ▾ · 🔍 · Lista (3) · PEDIR COTAÇÃO</div>
+    <div class="y"><b>HERO</b> 4 diapositivos: Instituições · Som e eventos · Casa · Construção e energia — título, frase, 2 botões</div>
+    <div>Barra de confiança (5 itens)</div>
+    <div><b>As 6 áreas</b> — cartões 01–06 com imagem e nº de subcategorias</div>
+    <div>Mais pedidos — 8 artigos “+ Cotação”</div>
+    <div class="y">Como funciona a cotação (4 passos)</div>
+    <div>Serviços Eléctricos (faixa)</div>
+    <div>Clientes (logótipos) · Números</div>
+    <div>Destaques · Catálogo PDF</div>
+    <div class="h">CTA cotação + rodapé</div>
+  </div>
+  <div>
+    <h4>Regras</h4>
+    <ul>
+      <li>Hero: imagens leves (WebP), pode ser vídeo curto sem som (máx. 6 MB). Sem slider automático rápido: mínimo 7 s por diapositivo, com pausa.</li>
+      <li>“Mais pedidos” é escolhido no painel (campo “destaque na home”).</li>
+      <li>Números <span class="fill">[A PREENCHER: anos, clientes, artigos, províncias]</span>.</li>
+      <li>Clientes: só logótipos com autorização.</li>
+    </ul>
+  </div>
+  </div>
+  <h3>8.2 Página de área (ex.: Som e Áudio)</h3>
+  <div class="grid2">
+  <div class="wf">
+    <div class="y">Cabeçalho da área: nº, nome, frase, imagem, botão WhatsApp</div>
+    <div class="h">Barra de subcategorias fixa (desliza): Colunas activas · PA · Monitores · Line array …</div>
+    <div><b>Subcategoria</b> título + descrição curta + botão WhatsApp</div>
+    <div class="row" style="grid-template-columns:1fr 1fr 1fr 1fr"><div>img<br>título<br>+ Cotação</div><div>img</div><div>img</div><div>img</div></div>
+    <div><b>Subcategoria seguinte</b> …</div>
+    <div class="h">CTA “Não encontrou? Peça-nos” → formulário</div>
+  </div>
+  <div>
+    <h4>Regras</h4>
+    <ul>
+      <li>Grelha: 4 colunas no computador, 2 no telemóvel; espaço generoso entre cartões.</li>
+      <li>Clicar na imagem abre visualização maior (lightbox simples), com “+ Cotação”.</li>
+      <li>Barra de subcategorias realça a secção visível (scroll-spy).</li>
+      <li>Filtro rápido por texto dentro da área.</li>
+    </ul>
+  </div>
+  </div>
+  <h3>8.3 Catálogo (visão geral)</h3>
+  <p>As 6 áreas em grelha, cada uma com a lista das suas subcategorias (links-âncora), pesquisa global e descarga de <b>um único catálogo PDF</b> (sem PDFs por área).</p>
+  <h3>8.4 Lista de cotação</h3>
+  <p>Tabela dos artigos escolhidos (imagem, título, subcategoria, quantidade editável, nota, remover) + formulário do capítulo 9.</p>
+  <h3>8.5 Serviços Eléctricos (nova)</h3>
+  <ul>
+    <li>Hero “Onde a energia encontra a possibilidade” · parceria Charlton Electrical (40+ anos, certificação PV Green Card, cercas eléctricas acreditadas).</li>
+    <li>Serviços: instalações gerais; alterações e ampliações; certificado de conformidade (COC); emergência; manutenção; solar (projecto, instalação, manutenção); inversores e baterias; cercas eléctricas.</li>
+    <li>Produtos: grelha como nas outras áreas (+ Cotação).</li>
+    <li>Formulário <b>“Pedir visita técnica”</b>: tipo de imóvel, serviço, localização, data preferida, fotos.</li>
+  </ul>
+  <h3>8.6 Sobre · Clientes e projectos · Destaques · Contacto</h3>
+  <ul>
+    <li><b>Sobre</b>: história desde 2003, missão, visão, clientes, estratégia B2B, serviços (montagem, manutenção, entrega grátis até 20 km), parceiros, 2 lojas. Texto <b>diferente</b> do da MQS.</li>
+    <li><b>Clientes e projectos</b>: logótipos e casos de fornecimento (cliente, o que foi fornecido, ano, fotos) <span class="fill">[A PREENCHER]</span>.</li>
+    <li><b>Destaques</b>: página com filtro por tipo — <b>Campanhas, Promoções, Acção social, Anúncios, Produtos em destaque, Dias especiais e Eventos</b>. Cada publicação tem <b>página própria</b> (imagem, texto, produtos com “Pedir cotação”, botões de partilha WhatsApp/Facebook/LinkedIn/copiar link e ligação às redes). Em WordPress: um artigo por publicação, com categoria; promoções com data de fim saem sozinhas. Publicação automática nas redes via Meta Business Suite (Facebook/Instagram) e partilha manual para LinkedIn e TikTok.</li>
+    <li><b>Marcas e parceiros</b>: logótipos de clientes (EDM, CFM, Vodacom, Cimentos de Moçambique, Tropigalia, Hisense) e de marcas fornecidas (Samsung, LG, Hisense, Haier, Bosch, Gree, DePoint), com autorização de uso.</li>
+    <li><b>Contacto</b>: 2 lojas com mapa, telefones, emails, horário, formulário geral.</li>
+  </ul>
+</section>
+
+<section class="chap tight">
+  <h2><span class="n">9</span>Lista de cotação e formulários</h2>
+  <p>É a peça mais importante do site. Funciona como um carrinho <b>sem preços nem pagamento</b>.</p>
+  <div class="flow">
+    <div><b>1 · Escolher</b>Círculo + no canto da foto de cada artigo (ou “Pedir esta linha”)</div>
+    <div><b>2 · Rever</b>Lista com quantidades e notas</div>
+    <div><b>3 · Enviar</b>Dados do cliente e da entrega</div>
+    <div><b>4 · Confirmar</b>Referência SM-2026-12345 + WhatsApp</div>
+  </div>
+  <h3>9.1 Funcionamento</h3>
+  <ol>
+    <li>A lista guarda-se no navegador do visitante (<code>localStorage</code>) até enviar; não exige conta.</li>
+    <li>Ícone de prancheta (lista de cotação) no cabeçalho, ao lado da lupa, com contador; mensagem discreta “Adicionado / Removido da cotação”.</li>
+    <li>Também existe “Pedido livre” para quem não encontra o artigo.</li>
+  </ol>
+  <h3>9.2 Campos do formulário</h3>
+  <table>
+    <tr><th>Campo</th><th>Obrig.</th><th>Notas</th></tr>
+    <tr><td>Nome</td><td>Sim</td><td></td></tr>
+    <tr><td>Telefone / WhatsApp</td><td>Sim</td><td>Formato +258</td></tr>
+    <tr><td>Email</td><td>Sim</td><td>Para enviar a confirmação</td></tr>
+    <tr><td>Tipo de cliente</td><td>Sim</td><td>Particular · Empresa · Governo/Instituição · ONG · Projecto</td></tr>
+    <tr><td>Organização e NUIT</td><td>Não</td><td>Aparece se não for particular</td></tr>
+    <tr><td>Local de entrega</td><td>Sim</td><td>Cidade / província</td></tr>
+    <tr><td>Prazo pretendido</td><td>Não</td><td>Data</td></tr>
+    <tr><td>Precisa de montagem / instalação?</td><td>Não</td><td>Sim / Não</td></tr>
+    <tr><td>Artigos e quantidades</td><td>Sim</td><td>Vindos da lista</td></tr>
+    <tr><td>Observações · anexos</td><td>Não</td><td>PDF/JPG, até 5 ficheiros, 10 MB (ex.: caderno de encargos)</td></tr>
+    <tr><td>Consentimento de privacidade</td><td>Sim</td><td>Caixa de confirmação</td></tr>
+  </table>
+  <h3>9.3 Envio e notificações</h3>
+  <ul>
+    <li><span class="must">OBRIGATÓRIO</span> Cada cotação chega aos <b>dois emails</b>: <code>sm@soundmania.co.mz</code> e <code>amustaque@soundmania.co.mz</code> (lista editável no painel; pode haver um email por área).</li>
+    <li>Assunto: <code>[SM-2026-12345] Cotação — Empresa X — 14 artigos</code>; corpo com tabela dos artigos; “Responder” vai para o cliente.</li>
+    <li>O cliente recebe email de confirmação com a referência e a lista.</li>
+    <li>Ecrã final com referência e botão <b>“Continuar no WhatsApp”</b> com o resumo pré-escrito.</li>
+    <li>Todas as cotações ficam gravadas no painel (estado: Nova · Em análise · Proposta enviada · Ganha · Perdida) e exportáveis em CSV/Excel.</li>
+    <li>Email enviado por <b>SMTP autenticado</b> (SPF, DKIM e DMARC configurados) para não cair no spam.</li>
+    <li>Anti-spam: campo-isca + Cloudflare Turnstile (sem quebra-cabeças para o cliente).</li>
+  </ul>
+</section>
+
+<section class="chap">
+  <h2><span class="n">10</span>WhatsApp, Facebook e Instagram</h2>
+  <ul>
+    <li><b>Botão flutuante</b> em todas as páginas: <code>https://wa.me/258863118670?text=…</code> com mensagem pré-escrita por página e por subcategoria, ex.: “Olá Sound Mania, procuro Line array. Podem enviar cotação?”.</li>
+    <li>Fora do horário, o balão diz “Deixe mensagem — respondemos no próximo dia útil”.</li>
+    <li>Número, mensagens e horário editáveis no painel.</li>
+    <li>Facebook e Instagram: ícones no cabeçalho e rodapé; bloco “Siga-nos” na home com as últimas publicações (só se for possível sem plugin pesado; senão imagens estáticas actualizadas à mão).</li>
+    <li>Cada clique em WhatsApp é medido como evento (capítulo 15).</li>
+  </ul>
+</section>
+
+<section class="chap">
+  <h2><span class="n">11</span>Arquitectura técnica</h2>
+  <h3>11.1 Pilha</h3>
+  <table>
+    <tr><th style="width:30%">Camada</th><th>Escolha</th></tr>
+    <tr><td>CMS</td><td>WordPress (última versão estável), PHP 8.2+, MySQL/MariaDB</td></tr>
+    <tr><td>Tema</td><td>Tema de blocos próprio <code>soundmania</code> (theme.json + patterns), sem builder</td></tr>
+    <tr><td>Plugin próprio</td><td><code>sm-core</code>: tipo <code>sm_artigo</code>, taxonomia <code>sm_categoria</code>, lista de cotação, gravação de pedidos, emails, exportação CSV, definições SM (contactos, emails, WhatsApp)</td></tr>
+    <tr><td>Front-end</td><td>HTML + CSS + JavaScript simples (sem frameworks); &lt; 60 KB de JS</td></tr>
+    <tr><td>Idiomas</td><td>Polylang (PT padrão, EN)</td></tr>
+  </table>
+  <h3>11.2 Estrutura do plugin <code>sm-core</code></h3>
+<pre>sm-core/
+  sm-core.php            arranque e definições
+  includes/artigos.php   tipo de conteúdo + taxonomia + campos
+  includes/cotacao.php   lista, formulário, gravação, referência
+  includes/emails.php    modelos de email (cliente e SM)
+  includes/export.php    exportar CSV/Excel
+  includes/definicoes.php página "SM — Definições" no painel
+  assets/cotacao.js      lista no navegador (localStorage)
+  README.md              como funciona e como alterar</pre>
+  <h3>11.3 Importação do catálogo</h3>
+  <p>Script de importação (CSV → artigos) para carregar as ~500 imagens de uma vez: colunas <code>area, subcategoria, titulo_pt, titulo_en, imagem, nota, ordem</code>. O mesmo CSV serve para futuras actualizações do catálogo.</p>
+  <h3>11.4 Plugins aprovados (máx. 10)</h3>
+  <table>
+    <tr><th>Plugin</th><th>Função</th></tr>
+    <tr><td>Polylang</td><td>PT/EN</td></tr>
+    <tr><td>Yoast SEO ou Rank Math (um só)</td><td>SEO, sitemap</td></tr>
+    <tr><td>WP Mail SMTP</td><td>Envio fiável de emails</td></tr>
+    <tr><td>UpdraftPlus</td><td>Cópias de segurança externas</td></tr>
+    <tr><td>Wordfence (ou equivalente)</td><td>Segurança, 2FA</td></tr>
+    <tr><td>Simple Cloudflare Turnstile</td><td>Anti-spam</td></tr>
+    <tr><td>Complianz (ou equivalente)</td><td>Aviso de cookies</td></tr>
+    <tr><td>Site Kit by Google (opcional)</td><td>Analytics / Search Console no painel</td></tr>
+  </table>
+</section>
+
+<section class="chap">
+  <h2><span class="n">12</span>Gestão de conteúdos pela empresa</h2>
+  <table>
+    <tr><th style="width:40%">Tarefa</th><th>Como (no painel)</th></tr>
+    <tr><td>Adicionar artigo</td><td>Artigos → Adicionar → título, imagem, escolher subcategoria → Publicar</td></tr>
+    <tr><td>Nova subcategoria</td><td>Artigos → Categorias → nome, descrição, área-mãe</td></tr>
+    <tr><td>Actualizar o catálogo inteiro</td><td>Ferramentas → Importar CSV (modelo fornecido)</td></tr>
+    <tr><td>Publicar promoção</td><td>Destaques → Adicionar → data de fim (sai sozinha)</td></tr>
+    <tr><td>Mudar emails / WhatsApp / telefones</td><td>SM — Definições</td></tr>
+    <tr><td>Ver e exportar cotações</td><td>Cotações → filtrar mês → Exportar</td></tr>
+    <tr><td>Trocar PDF do catálogo</td><td>Multimédia → substituir ficheiro (mesmo link)</td></tr>
+  </table>
+  <p>Perfis: <b>Administrador</b> (direcção/TI), <b>Editor</b> (marketing: conteúdos), <b>Comercial</b> (só ver e mudar estado das cotações).</p>
+  <p>Entregar <b>manual ilustrado em PDF</b> + <b>vídeos curtos</b> (2–5 min) de cada tarefa acima.</p>
+</section>
+
+<section class="chap">
+  <h2><span class="n">13</span>Segurança</h2>
+  <ul>
+    <li>HTTPS obrigatório (certificado automático); cabeçalhos de segurança (HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy).</li>
+    <li>Autenticação de 2 factores para todos os utilizadores do painel; endereço de login protegido; limite de tentativas.</li>
+    <li>Actualizações de segurança automáticas; restantes actualizações testadas mensalmente num site de testes (staging).</li>
+    <li>Ficheiros enviados pelos clientes: só PDF/JPG/PNG, verificados, guardados fora da pasta pública e apagados após 12 meses.</li>
+    <li>Sem dados de cartões ou pagamentos no site.</li>
+    <li>Registo de actividade dos utilizadores do painel.</li>
+  </ul>
+</section>
+
+<section class="chap">
+  <h2><span class="n">14</span>Desempenho, SEO, idiomas e acessibilidade</h2>
+  <h4>Desempenho</h4>
+  <ul><li>Google PageSpeed ≥ 90 no telemóvel; página inicial &lt; 1,5 MB; imagens WebP com carregamento diferido; cache de página e CDN (Cloudflare).</li></ul>
+  <h4>SEO</h4>
+  <ul>
+    <li>Título e descrição únicos por página, ex.: “Line Array e Som Profissional em Maputo | Sound Mania”.</li>
+    <li>Dados estruturados <code>LocalBusiness</code> (2 lojas) e <code>Product</code> sem preço/<code>ItemList</code> nas áreas.</li>
+    <li>Sitemap, Google Search Console, Perfil de Empresa no Google para cada loja.</li>
+    <li>Redirecionar URLs antigos do site actual (301) para as novas páginas.</li>
+  </ul>
+  <h4>Idiomas</h4><p>PT e EN com a mesma estrutura; os títulos EN vêm do catálogo bilingue.</p>
+  <h4>Acessibilidade</h4><p>WCAG 2.1 AA: contraste, navegação por teclado, textos alternativos, formulários com etiquetas.</p>
+</section>
+
+<section class="chap">
+  <h2><span class="n">15</span>Relatórios e analítica</h2>
+  <ul>
+    <li>Google Analytics 4 + Meta Pixel, <b>só após consentimento</b> de cookies.</li>
+    <li>Eventos: <code>add_to_quote</code>, <code>generate_lead</code> (cotação enviada), <code>whatsapp_click</code>, <code>catalog_download</code>, <code>search</code>, <code>tech_visit_request</code>.</li>
+    <li>Relatório mensal automático por email (painel SM): cotações por área, artigos mais pedidos, origem dos visitantes, cliques WhatsApp, pesquisas sem resultado (mostram o que falta no catálogo).</li>
+  </ul>
+</section>
+
+<section class="chap">
+  <h2><span class="n">16</span>Alojamento, domínio, email e cópias de segurança</h2>
+  <ul>
+    <li>Domínio <code>soundmania.co.mz</code> em nome da SM <span class="fill">[A PREENCHER: confirmar registo e acesso]</span>.</li>
+    <li>Alojamento gerido com PHP 8.2+, SSD, cópias diárias, staging, suporte; servidor na África do Sul ou Europa.</li>
+    <li>Emails da empresa num serviço profissional (Google Workspace ou Microsoft 365) com SPF, DKIM e DMARC.</li>
+    <li>Cópias: diárias (30 dias) + semanais (12 semanas) num destino externo (ex.: Google Drive da SM). Teste de restauro trimestral.</li>
+  </ul>
+</section>
+
+<section class="chap">
+  <h2><span class="n">17</span>Plano de trabalho passo a passo</h2>
+  <table>
+    <tr><th style="width:5%">#</th><th style="width:28%">Fase</th><th>Tarefas</th><th style="width:12%">Duração</th></tr>
+    <tr><td>1</td><td>Arranque</td><td>Contas em nome da SM, repositório, alojamento, staging</td><td>2 dias</td></tr>
+    <tr><td>2</td><td>Conteúdos</td><td>Extrair e limpar imagens do catálogo; CSV com títulos e descrições; validação SM</td><td>5 dias</td></tr>
+    <tr><td>3</td><td>Design</td><td>theme.json, componentes, protótipo da home e de uma área (aprovação SM)</td><td>4 dias</td></tr>
+    <tr><td>4</td><td>Tema</td><td>Templates e patterns de todas as páginas</td><td>5 dias</td></tr>
+    <tr><td>5</td><td>Plugin sm-core</td><td>Artigos, categorias, importação CSV</td><td>3 dias</td></tr>
+    <tr><td>6</td><td>Lista de cotação</td><td>Lista, formulário, emails, painel de cotações, exportação</td><td>4 dias</td></tr>
+    <tr><td>7</td><td>Serviços Eléctricos</td><td>Página e pedido de visita técnica</td><td>1 dia</td></tr>
+    <tr><td>8</td><td>Importação</td><td>Carregar todo o catálogo; pesquisa</td><td>2 dias</td></tr>
+    <tr><td>9</td><td>EN</td><td>Tradução e revisão</td><td>2 dias</td></tr>
+    <tr><td>10</td><td>SEO, analítica, segurança</td><td>Capítulos 13–15; redirecionamentos 301</td><td>2 dias</td></tr>
+    <tr><td>11</td><td>Testes</td><td>Telemóvel, navegadores, emails, PageSpeed, acessibilidade</td><td>2 dias</td></tr>
+    <tr><td>12</td><td>Formação e entrega</td><td>Manual, vídeos, sessão de formação, publicação</td><td>2 dias</td></tr>
+  </table>
+</section>
+
+<section class="chap">
+  <h2><span class="n">18</span>Entregáveis e critérios de aceitação</h2>
+  <h3>18.1 Entregáveis</h3>
+  <ul>
+    <li>Site publicado em <code>soundmania.co.mz</code> (PT/EN) + site de testes.</li>
+    <li>Repositório Git com tema, plugin, README e histórico.</li>
+    <li>CSV do catálogo + pasta de imagens WebP.</li>
+    <li>Manual de gestão (PDF) + vídeos + documento técnico (instalação, cópias, actualizações).</li>
+    <li>Lista de contas e acessos no cofre da SM.</li>
+  </ul>
+  <h3>18.2 Lista de aceitação</h3>
+  <table>
+    <tr><th style="width:6%">✓</th><th>Teste</th></tr>
+    <tr><td>☐</td><td>Todas as subcategorias do catálogo existem no site, com imagens sem repetição e título em cada imagem.</td></tr>
+    <tr><td>☐</td><td>Uma cotação com 10 artigos de 3 áreas chega aos 2 emails em menos de 1 minuto, com referência, e fica no painel.</td></tr>
+    <tr><td>☐</td><td>O cliente recebe confirmação e consegue continuar no WhatsApp com o resumo.</td></tr>
+    <tr><td>☐</td><td>Contactos correctos em todo o site (86 311 8670, 2 emails, 2 lojas); nenhum vestígio de soundmania@tdm.co.mz ou 86 311 8610.</td></tr>
+    <tr><td>☐</td><td>Nenhuma promessa de loja online (pagamento, devoluções, preços).</td></tr>
+    <tr><td>☐</td><td>Serviços Eléctricos com pedido de visita técnica a funcionar.</td></tr>
+    <tr><td>☐</td><td>PageSpeed telemóvel ≥ 90; sem erros na consola; HTTPS; 2FA activa.</td></tr>
+    <tr><td>☐</td><td>Funcionário da SM faz sozinho as tarefas do capítulo 12 em menos de 10 minutos cada.</td></tr>
+    <tr><td>☐</td><td>Cópia de segurança restaurada com sucesso no site de testes.</td></tr>
+  </table>
+</section>
+
+<section class="chap">
+  <h2><span class="n">19</span>Manutenção a longo prazo</h2>
+  <ul>
+    <li><b>Mensal</b>: actualizações, verificação de cópias, relatório, teste do formulário.</li>
+    <li><b>Trimestral</b>: teste de restauro, revisão de utilizadores e palavras-passe, PageSpeed.</li>
+    <li><b>A cada novo catálogo</b>: actualizar CSV e imagens; substituir PDFs.</li>
+    <li><b>Anual</b>: renovar domínio e alojamento; rever textos, preços de serviço e contactos; auditoria de segurança.</li>
+    <li>Contrato de manutenção com tempo de resposta definido <span class="fill">[A PREENCHER]</span>. Se o desenvolvedor sair, outro deve conseguir continuar só com a documentação.</li>
+  </ul>
+</section>
+
+<section class="chap">
+  <h2><span class="n">20</span>Conteúdos a preencher pela Sound Mania</h2>
+  <table>
+    <tr><th style="width:6%">#</th><th>Item</th></tr>
+    <tr><td>1</td><td>Confirmar número de WhatsApp (proposta: +258 86 311 8670)</td></tr>
+    <tr><td>2</td><td>Horário das 2 lojas e localização exacta no Google Maps</td></tr>
+    <tr><td>3</td><td>Links do Facebook e Instagram</td></tr>
+    <tr><td>4</td><td>Logótipo oficial em vector (SVG/AI) e código exacto do amarelo</td></tr>
+    <tr><td>5</td><td>Logótipos de clientes com autorização; casos de fornecimento (cliente, artigos, ano, fotos)</td></tr>
+    <tr><td>6</td><td>Números da empresa (anos, clientes, artigos fornecidos, províncias)</td></tr>
+    <tr><td>7</td><td>Texto “Sobre” validado e diferente do da MQS; relação entre as empresas</td></tr>
+    <tr><td>8</td><td>Acordo com a Charlton Electrical para usar nome e informação no site</td></tr>
+    <tr><td>9</td><td>Fotografias reais das lojas, equipa, armazém e entregas</td></tr>
+    <tr><td>10</td><td>PDF final do catálogo (um único ficheiro)</td></tr>
+    <tr><td>11</td><td>Emails por área (se quiserem separar, além dos 2 emails principais)</td></tr>
+    <tr><td>12</td><td>Texto de privacidade validado por jurista</td></tr>
+  </table>
+  <div class="ok"><b>Próximo passo:</b> com este guia aprovado, é produzido o <b>protótipo HTML/CSS</b> completo do site (com o catálogo, a Lista de Cotação e os Serviços Eléctricos), que serve de referência visual e de conteúdo para o desenvolvimento final.</div>
+</section>
+
+</body>
+</html>

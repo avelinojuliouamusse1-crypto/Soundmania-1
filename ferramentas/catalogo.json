@@ -1,0 +1,3876 @@
+[
+ {
+  "id": "protecao-seguranca",
+  "n": "01",
+  "pt": "Protecção e Segurança",
+  "en": "Protection and Security",
+  "hero": "hero-seguranca",
+  "lead_pt": "Fardamento, coletes balísticos, EPI, rádios e equipamento de campo para forças de segurança, empresas e instituições.",
+  "lead_en": "Uniforms, ballistic vests, PPE, radios and field equipment for security forces, companies and institutions.",
+  "subs": [
+   {
+    "id": "uniformes-tacticos",
+    "pt": "Uniformes e equipamentos tácticos",
+    "en": "Uniforms and tactical equipment",
+    "dpt": "Camisas e fardas de serviço para segurança pública e privada.",
+    "den": "Service shirts and uniforms for public and private security.",
+    "pages": [
+     9
+    ],
+    "items": [
+     {
+      "img": "uniformes-tacticos-01",
+      "pt": "Camisa de farda de manga curta",
+      "en": "Short-sleeve uniform shirt",
+      "w": 660,
+      "h": 720
+     },
+     {
+      "img": "uniformes-tacticos-02",
+      "pt": "Camisa táctica preta",
+      "en": "Black tactical shirt",
+      "w": 312,
+      "h": 419
+     },
+     {
+      "img": "uniformes-tacticos-03",
+      "pt": "Camisas de farda em várias cores",
+      "en": "Uniform shirts in several colours",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "uniformes-tacticos-04",
+      "pt": "Camisa de serviço azul-clara",
+      "en": "Light blue service shirt",
+      "w": 556,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "uniformes-seguranca",
+    "pt": "Uniformes de segurança",
+    "en": "Security uniforms",
+    "dpt": "Casacos, coletes e camisolas com identificação “Security”.",
+    "den": "Jackets, vests and hoodies with “Security” identification.",
+    "pages": [
+     10
+    ],
+    "items": [
+     {
+      "img": "uniformes-seguranca-01",
+      "pt": "Casacos Security com capuz",
+      "en": "Hooded Security jackets",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "uniformes-seguranca-02",
+      "pt": "Colete multibolsos preto",
+      "en": "Black multi-pocket vest",
+      "w": 412,
+      "h": 600
+     },
+     {
+      "img": "uniformes-seguranca-03",
+      "pt": "Camisola Security com capuz",
+      "en": "Security hoodie",
+      "w": 475,
+      "h": 720
+     },
+     {
+      "img": "uniformes-seguranca-04",
+      "pt": "Casaco Security de inverno",
+      "en": "Winter Security jacket",
+      "w": 582,
+      "h": 720
+     },
+     {
+      "img": "uniformes-seguranca-05",
+      "pt": "Casaco corta-vento Security",
+      "en": "Security windbreaker",
+      "w": 539,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "fardamento",
+    "pt": "Fardamento",
+    "en": "Uniforms",
+    "dpt": "Fardas de trabalho e de serviço em várias cores e tamanhos.",
+    "den": "Work and service uniforms in several colours and sizes.",
+    "pages": [
+     11
+    ],
+    "items": [
+     {
+      "img": "fardamento-01",
+      "pt": "Conjunto táctico preto",
+      "en": "Black tactical set",
+      "w": 540,
+      "h": 720
+     },
+     {
+      "img": "fardamento-02",
+      "pt": "Farda azul-marinho",
+      "en": "Navy blue uniform",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "fardamento-03",
+      "pt": "Farda de segurança cinzenta",
+      "en": "Grey security uniform",
+      "w": 519,
+      "h": 720
+     },
+     {
+      "img": "fardamento-04",
+      "pt": "Farda caqui",
+      "en": "Khaki uniform",
+      "w": 720,
+      "h": 679
+     }
+    ]
+   },
+   {
+    "id": "epi",
+    "pt": "Equipamento de protecção individual (EPI)",
+    "en": "Personal protective equipment (PPE)",
+    "dpt": "Fatos-macaco, alta visibilidade, bombeiro, calçado, luvas, máscaras e protecção auditiva.",
+    "den": "Coveralls, high visibility, firefighter gear, footwear, gloves, masks and hearing protection.",
+    "pages": [
+     12,
+     13,
+     14
+    ],
+    "items": [
+     {
+      "img": "epi-01",
+      "pt": "Equipamento de bombeiro",
+      "en": "Firefighter gear",
+      "w": 424,
+      "h": 720
+     },
+     {
+      "img": "epi-02",
+      "pt": "Camisas de alta visibilidade",
+      "en": "High-visibility shirts",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "epi-03",
+      "pt": "Camisa com faixas refletoras",
+      "en": "Shirt with reflective strips",
+      "w": 533,
+      "h": 528
+     },
+     {
+      "img": "epi-04",
+      "pt": "Camisa de trabalho com refletor",
+      "en": "Work shirt with reflectors",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "epi-05",
+      "pt": "Bata de trabalho verde",
+      "en": "Green work coat",
+      "w": 432,
+      "h": 720
+     },
+     {
+      "img": "epi-06",
+      "pt": "Bata de trabalho azul",
+      "en": "Blue work coat",
+      "w": 497,
+      "h": 720
+     },
+     {
+      "img": "epi-07",
+      "pt": "Coletes de identificação coloridos",
+      "en": "Coloured ID vests",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "epi-08",
+      "pt": "Fardas de trabalho bicolores",
+      "en": "Two-tone work uniforms",
+      "w": 513,
+      "h": 589
+     },
+     {
+      "img": "epi-09",
+      "pt": "Fato de trabalho refletor azul",
+      "en": "Blue reflective work suit",
+      "w": 702,
+      "h": 720
+     },
+     {
+      "img": "epi-10",
+      "pt": "Fato-macaco azul-marinho",
+      "en": "Navy coverall",
+      "w": 474,
+      "h": 632
+     },
+     {
+      "img": "epi-11",
+      "pt": "Fato-macaco cinzento",
+      "en": "Grey coverall",
+      "w": 640,
+      "h": 720
+     },
+     {
+      "img": "epi-12",
+      "pt": "Sapatos de segurança",
+      "en": "Safety shoes",
+      "w": 720,
+      "h": 626
+     },
+     {
+      "img": "epi-13",
+      "pt": "Botas de segurança",
+      "en": "Safety boots",
+      "w": 680,
+      "h": 720
+     },
+     {
+      "img": "epi-14",
+      "pt": "Galochas de borracha",
+      "en": "Rubber gumboots",
+      "w": 486,
+      "h": 500
+     },
+     {
+      "img": "epi-15",
+      "pt": "Luvas de soldador",
+      "en": "Welding gloves",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "epi-16",
+      "pt": "Luvas de borracha",
+      "en": "Rubber gloves",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "epi-17",
+      "pt": "Máscara respiratória",
+      "en": "Respirator mask",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "epi-18",
+      "pt": "Viseira de protecção facial",
+      "en": "Face shield",
+      "w": 320,
+      "h": 297
+     },
+     {
+      "img": "epi-19",
+      "pt": "Protectores auriculares",
+      "en": "Ear defenders",
+      "w": 462,
+      "h": 500
+     }
+    ]
+   },
+   {
+    "id": "camuflado",
+    "pt": "Cintos, luvas e equipamento integral",
+    "en": "Belts, gloves and full gear",
+    "dpt": "Fardamento camuflado completo: casacos, calças, camisolas e t-shirts.",
+    "den": "Complete camouflage uniforms: jackets, trousers, sweaters and T-shirts.",
+    "pages": [
+     15
+    ],
+    "items": [
+     {
+      "img": "camuflado-01",
+      "pt": "Camisola camuflada",
+      "en": "Camouflage sweater",
+      "w": 716,
+      "h": 720
+     },
+     {
+      "img": "camuflado-02",
+      "pt": "Farda de combate camuflada",
+      "en": "Camouflage combat uniform",
+      "w": 461,
+      "h": 670
+     },
+     {
+      "img": "camuflado-03",
+      "pt": "Casaco camuflado",
+      "en": "Camouflage jacket",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "camuflado-04",
+      "pt": "T-shirt camuflada",
+      "en": "Camouflage T-shirt",
+      "w": 609,
+      "h": 720
+     },
+     {
+      "img": "camuflado-05",
+      "pt": "T-shirts tácticas lisas",
+      "en": "Plain tactical T-shirts",
+      "w": 600,
+      "h": 600
+     },
+     {
+      "img": "camuflado-06",
+      "pt": "Conjunto táctico multicam",
+      "en": "Multicam tactical set",
+      "w": 720,
+      "h": 687
+     },
+     {
+      "img": "camuflado-07",
+      "pt": "Calças camufladas",
+      "en": "Camouflage trousers",
+      "w": 408,
+      "h": 720
+     },
+     {
+      "img": "camuflado-08",
+      "pt": "Calças camufladas justas",
+      "en": "Slim camouflage trousers",
+      "w": 307,
+      "h": 666
+     },
+     {
+      "img": "camuflado-09",
+      "pt": "Calças de combate camufladas",
+      "en": "Camouflage combat trousers",
+      "w": 446,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "bolsas-tacticas",
+    "pt": "Pastas e bolsas tácticas",
+    "en": "Tactical bags and pouches",
+    "dpt": "Mochilas, bolsas modulares, cantis, talheres de campanha e facas.",
+    "den": "Backpacks, modular pouches, canteens, field cutlery and knives.",
+    "pages": [
+     16
+    ],
+    "items": [
+     {
+      "img": "bolsas-tacticas-01",
+      "pt": "Mochila de campanha",
+      "en": "Field backpack",
+      "w": 474,
+      "h": 656
+     },
+     {
+      "img": "bolsas-tacticas-02",
+      "pt": "Mochila táctica verde",
+      "en": "Green tactical backpack",
+      "w": 575,
+      "h": 720
+     },
+     {
+      "img": "bolsas-tacticas-03",
+      "pt": "Mochila táctica multicam",
+      "en": "Multicam tactical backpack",
+      "w": 572,
+      "h": 600
+     },
+     {
+      "img": "bolsas-tacticas-04",
+      "pt": "Bolsa de primeiros socorros",
+      "en": "First aid pouch",
+      "w": 635,
+      "h": 709
+     },
+     {
+      "img": "bolsas-tacticas-05",
+      "pt": "Kit de ferramentas táctico",
+      "en": "Tactical tool kit",
+      "w": 596,
+      "h": 720
+     },
+     {
+      "img": "bolsas-tacticas-06",
+      "pt": "Talheres de campanha dobráveis",
+      "en": "Folding field cutlery",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "bolsas-tacticas-07",
+      "pt": "Cantil com bolsa",
+      "en": "Canteen with pouch",
+      "w": 720,
+      "h": 657
+     },
+     {
+      "img": "bolsas-tacticas-08",
+      "pt": "Garrafa térmica camuflada",
+      "en": "Camouflage flask",
+      "w": 395,
+      "h": 720
+     },
+     {
+      "img": "bolsas-tacticas-09",
+      "pt": "Talheres de campanha",
+      "en": "Field cutlery set",
+      "w": 449,
+      "h": 484
+     },
+     {
+      "img": "bolsas-tacticas-10",
+      "pt": "Baioneta com bainha",
+      "en": "Bayonet with sheath",
+      "w": 383,
+      "h": 720
+     },
+     {
+      "img": "bolsas-tacticas-11",
+      "pt": "Canivete táctico",
+      "en": "Tactical folding knife",
+      "w": 388,
+      "h": 441
+     },
+     {
+      "img": "bolsas-tacticas-12",
+      "pt": "Faca táctica preta",
+      "en": "Black tactical knife",
+      "w": 278,
+      "h": 300
+     },
+     {
+      "img": "bolsas-tacticas-13",
+      "pt": "Faca de mato",
+      "en": "Survival knife",
+      "w": 694,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "capacetes",
+    "pt": "Capacetes, chapéus e acessórios",
+    "en": "Helmets, hats and accessories",
+    "dpt": "Capacetes, bonés tácticos, luvas, cintos, joelheiras e bastões.",
+    "den": "Helmets, tactical caps, gloves, belts, knee pads and batons.",
+    "pages": [
+     17
+    ],
+    "items": [
+     {
+      "img": "capacetes-01",
+      "pt": "Boné e balaclava camuflados",
+      "en": "Camo cap and balaclava",
+      "w": 589,
+      "h": 720
+     },
+     {
+      "img": "capacetes-02",
+      "pt": "Capacete camuflado",
+      "en": "Camouflage helmet",
+      "w": 383,
+      "h": 383
+     },
+     {
+      "img": "capacetes-03",
+      "pt": "Boné de patrulha",
+      "en": "Patrol cap",
+      "w": 720,
+      "h": 482
+     },
+     {
+      "img": "capacetes-04",
+      "pt": "Luvas tácticas sem dedos",
+      "en": "Fingerless tactical gloves",
+      "w": 717,
+      "h": 632
+     },
+     {
+      "img": "capacetes-05",
+      "pt": "Luvas tácticas verdes",
+      "en": "Green tactical gloves",
+      "w": 500,
+      "h": 452
+     },
+     {
+      "img": "capacetes-06",
+      "pt": "Luvas tácticas pretas",
+      "en": "Black tactical gloves",
+      "w": 672,
+      "h": 720
+     },
+     {
+      "img": "capacetes-07",
+      "pt": "Cinto táctico",
+      "en": "Tactical belt",
+      "w": 502,
+      "h": 542
+     },
+     {
+      "img": "capacetes-08",
+      "pt": "Cintos de lona",
+      "en": "Canvas belts",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "capacetes-09",
+      "pt": "Cintos em várias cores",
+      "en": "Belts in several colours",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "capacetes-10",
+      "pt": "Joelheiras e cotoveleiras",
+      "en": "Knee and elbow pads",
+      "w": 518,
+      "h": 607
+     },
+     {
+      "img": "capacetes-11",
+      "pt": "Joelheiras pretas",
+      "en": "Black knee pads",
+      "w": 511,
+      "h": 720
+     },
+     {
+      "img": "capacetes-12",
+      "pt": "Bastão policial",
+      "en": "Police baton",
+      "w": 446,
+      "h": 500
+     }
+    ]
+   },
+   {
+    "id": "coletes",
+    "pt": "Coletes tácticos e balísticos",
+    "en": "Tactical and ballistic vests",
+    "dpt": "Coletes modulares, porta-placas e balísticos; capas de chuva e ponchos.",
+    "den": "Modular, plate carrier and ballistic vests; raincoats and ponchos.",
+    "pages": [
+     18
+    ],
+    "items": [
+     {
+      "img": "coletes-01",
+      "pt": "Colete táctico modular",
+      "en": "Modular tactical vest",
+      "w": 670,
+      "h": 720
+     },
+     {
+      "img": "coletes-02",
+      "pt": "Colete balístico Sheriff",
+      "en": "Sheriff ballistic vest",
+      "w": 645,
+      "h": 692
+     },
+     {
+      "img": "coletes-03",
+      "pt": "Colete porta-placas",
+      "en": "Plate carrier vest",
+      "w": 617,
+      "h": 720
+     },
+     {
+      "img": "coletes-04",
+      "pt": "Colete balístico",
+      "en": "Ballistic vest",
+      "w": 457,
+      "h": 490
+     },
+     {
+      "img": "coletes-05",
+      "pt": "Colete táctico preto",
+      "en": "Black tactical vest",
+      "w": 672,
+      "h": 718
+     },
+     {
+      "img": "coletes-06",
+      "pt": "Colete porta-placas multicam",
+      "en": "Multicam plate carrier",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "coletes-07",
+      "pt": "Capa de chuva verde",
+      "en": "Green raincoat",
+      "w": 296,
+      "h": 500
+     },
+     {
+      "img": "coletes-08",
+      "pt": "Poncho impermeável",
+      "en": "Waterproof poncho",
+      "w": 418,
+      "h": 720
+     },
+     {
+      "img": "coletes-09",
+      "pt": "Poncho camuflado",
+      "en": "Camouflage poncho",
+      "w": 572,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "mascaras-radios",
+    "pt": "Máscaras, rádios e lanternas",
+    "en": "Masks, radios and flashlights",
+    "dpt": "Máscaras de protecção, rádios portáteis e lanternas tácticas.",
+    "den": "Protective masks, handheld radios and tactical flashlights.",
+    "pages": [
+     19
+    ],
+    "items": [
+     {
+      "img": "mascaras-radios-01",
+      "pt": "Máscara táctica com óculos",
+      "en": "Tactical goggle mask",
+      "w": 648,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-02",
+      "pt": "Máscara táctica espelhada",
+      "en": "Mirrored tactical mask",
+      "w": 664,
+      "h": 712
+     },
+     {
+      "img": "mascaras-radios-03",
+      "pt": "Máscara antigás",
+      "en": "Gas mask",
+      "w": 665,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-04",
+      "pt": "Máscara antigás com filtro",
+      "en": "Gas mask with filter",
+      "w": 480,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-05",
+      "pt": "Meia-máscara em rede",
+      "en": "Mesh half mask",
+      "w": 549,
+      "h": 588
+     },
+     {
+      "img": "mascaras-radios-06",
+      "pt": "Máscara de tecido camuflada",
+      "en": "Camouflage fabric mask",
+      "w": 656,
+      "h": 656
+     },
+     {
+      "img": "mascaras-radios-07",
+      "pt": "Máscara com filtro",
+      "en": "Filter mask",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-08",
+      "pt": "Rádio portátil",
+      "en": "Handheld radio",
+      "w": 448,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-09",
+      "pt": "Rádio profissional",
+      "en": "Professional radio",
+      "w": 374,
+      "h": 660
+     },
+     {
+      "img": "mascaras-radios-10",
+      "pt": "Par de rádios portáteis",
+      "en": "Pair of handheld radios",
+      "w": 563,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-11",
+      "pt": "Rádio com bolsa táctica",
+      "en": "Radio with tactical pouch",
+      "w": 544,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-12",
+      "pt": "Lanterna táctica longa",
+      "en": "Long tactical flashlight",
+      "w": 450,
+      "h": 450
+     },
+     {
+      "img": "mascaras-radios-13",
+      "pt": "Lanterna LED",
+      "en": "LED flashlight",
+      "w": 682,
+      "h": 720
+     },
+     {
+      "img": "mascaras-radios-14",
+      "pt": "Holofote recarregável",
+      "en": "Rechargeable spotlight",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "redes-camas",
+    "pt": "Redes mosquiteiras e camas de campanha",
+    "en": "Mosquito nets and camp beds",
+    "dpt": "Equipamento de campo para acampamentos e operações.",
+    "den": "Field equipment for camps and operations.",
+    "pages": [
+     20
+    ],
+    "items": [
+     {
+      "img": "redes-camas-01",
+      "pt": "Rede mosquiteira de campo",
+      "en": "Field mosquito net",
+      "w": 673,
+      "h": 720
+     },
+     {
+      "img": "redes-camas-02",
+      "pt": "Rede mosquiteira para cama",
+      "en": "Bed mosquito net",
+      "w": 679,
+      "h": 370
+     },
+     {
+      "img": "redes-camas-03",
+      "pt": "Cama de campanha com rede",
+      "en": "Camp bed with net",
+      "w": 551,
+      "h": 720
+     },
+     {
+      "img": "redes-camas-04",
+      "pt": "Rede mosquiteira dupla",
+      "en": "Double mosquito net",
+      "w": 704,
+      "h": 654
+     },
+     {
+      "img": "redes-camas-05",
+      "pt": "Cama de campanha",
+      "en": "Camp bed",
+      "w": 372,
+      "h": 372
+     },
+     {
+      "img": "redes-camas-06",
+      "pt": "Base de cama metálica",
+      "en": "Metal bed base",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "botas",
+    "pt": "Botas tácticas",
+    "en": "Tactical boots",
+    "dpt": "Botas de combate e de trabalho, cano alto e médio.",
+    "den": "Combat and work boots, high and mid cut.",
+    "pages": [
+     21
+    ],
+    "items": [
+     {
+      "img": "botas-01",
+      "pt": "Botas militares de cano alto",
+      "en": "High military boots",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "botas-02",
+      "pt": "Botas de selva",
+      "en": "Jungle boots",
+      "w": 300,
+      "h": 500
+     },
+     {
+      "img": "botas-03",
+      "pt": "Botas tácticas pretas",
+      "en": "Black tactical boots",
+      "w": 577,
+      "h": 720
+     },
+     {
+      "img": "botas-04",
+      "pt": "Botas de trabalho",
+      "en": "Work boots",
+      "w": 522,
+      "h": 522
+     },
+     {
+      "img": "botas-05",
+      "pt": "Botas camufladas",
+      "en": "Camouflage boots",
+      "w": 720,
+      "h": 689
+     }
+    ]
+   },
+   {
+    "id": "cozinha-campo",
+    "pt": "Utensílios e fogões de campo",
+    "en": "Field cookware and stoves",
+    "dpt": "Panelas industriais, marmitas, canecas e fogões a gás.",
+    "den": "Industrial pots, mess tins, mugs and gas stoves.",
+    "pages": [
+     22
+    ],
+    "items": [
+     {
+      "img": "cozinha-campo-01",
+      "pt": "Panela de ferro de três pés",
+      "en": "Three-legged cast iron pot",
+      "w": 463,
+      "h": 463
+     },
+     {
+      "img": "cozinha-campo-02",
+      "pt": "Pratos de alumínio",
+      "en": "Aluminium plates",
+      "w": 720,
+      "h": 517
+     },
+     {
+      "img": "cozinha-campo-03",
+      "pt": "Panela industrial de alumínio",
+      "en": "Industrial aluminium pot",
+      "w": 466,
+      "h": 265
+     },
+     {
+      "img": "cozinha-campo-04",
+      "pt": "Conjunto de marmitas",
+      "en": "Mess tin set",
+      "w": 496,
+      "h": 375
+     },
+     {
+      "img": "cozinha-campo-05",
+      "pt": "Bandejas de refeição em inox",
+      "en": "Stainless steel meal trays",
+      "w": 474,
+      "h": 474
+     },
+     {
+      "img": "cozinha-campo-06",
+      "pt": "Canecas em inox",
+      "en": "Stainless steel mugs",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cozinha-campo-07",
+      "pt": "Marmita de andares",
+      "en": "Stacked food carrier",
+      "w": 522,
+      "h": 720
+     },
+     {
+      "img": "cozinha-campo-08",
+      "pt": "Caixas de comida em inox",
+      "en": "Stainless steel food boxes",
+      "w": 720,
+      "h": 711
+     },
+     {
+      "img": "cozinha-campo-09",
+      "pt": "Faqueiro com suporte",
+      "en": "Cutlery set with stand",
+      "w": 451,
+      "h": 720
+     },
+     {
+      "img": "cozinha-campo-10",
+      "pt": "Fogão a gás de duas bocas",
+      "en": "Two-burner gas stove",
+      "w": 400,
+      "h": 400
+     },
+     {
+      "img": "cozinha-campo-11",
+      "pt": "Fogão industrial a gás",
+      "en": "Industrial gas stove",
+      "w": 487,
+      "h": 455
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "construcao",
+  "n": "02",
+  "pt": "Construção e Equipamentos",
+  "en": "Construction and Equipment",
+  "hero": "hero-construcao",
+  "lead_pt": "Ferramentas, geradores, andaimes e equipamento de segurança para obra e indústria.",
+  "lead_en": "Tools, generators, scaffolding and safety equipment for construction and industry.",
+  "subs": [
+   {
+    "id": "ferramentas-manuais",
+    "pt": "Ferramentas manuais e alvenaria",
+    "en": "Hand tools and masonry",
+    "dpt": "Carrinhos de mão, pás, enxadas, colheres de pedreiro e níveis.",
+    "den": "Wheelbarrows, shovels, hoes, trowels and levels.",
+    "pages": [
+     25
+    ],
+    "items": [
+     {
+      "img": "ferramentas-manuais-01",
+      "pt": "Carrinho de mão",
+      "en": "Wheelbarrow",
+      "w": 720,
+      "h": 597
+     },
+     {
+      "img": "ferramentas-manuais-02",
+      "pt": "Pá e picareta",
+      "en": "Shovel and pickaxe",
+      "w": 720,
+      "h": 625
+     },
+     {
+      "img": "ferramentas-manuais-03",
+      "pt": "Nível de bolha",
+      "en": "Spirit level",
+      "w": 460,
+      "h": 460
+     },
+     {
+      "img": "ferramentas-manuais-04",
+      "pt": "Colheres de pedreiro",
+      "en": "Masonry trowels",
+      "w": 462,
+      "h": 500
+     },
+     {
+      "img": "ferramentas-manuais-05",
+      "pt": "Enxada",
+      "en": "Hoe",
+      "w": 332,
+      "h": 500
+     },
+     {
+      "img": "ferramentas-manuais-06",
+      "pt": "Marreta",
+      "en": "Sledgehammer",
+      "w": 411,
+      "h": 500
+     }
+    ]
+   },
+   {
+    "id": "acessorios-obra",
+    "pt": "Acessórios e ferramentas de segurança",
+    "en": "Accessories and safety tools",
+    "dpt": "Fitas métricas, alicates, mangueiras, baldes e protecção.",
+    "den": "Measuring tapes, pliers, hoses, buckets and protection.",
+    "pages": [
+     26
+    ],
+    "items": [
+     {
+      "img": "acessorios-obra-01",
+      "pt": "Fita métrica",
+      "en": "Measuring tape",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-obra-02",
+      "pt": "Fita métrica com laser",
+      "en": "Laser measuring tape",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-obra-03",
+      "pt": "Protectores auriculares",
+      "en": "Ear defenders",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-obra-04",
+      "pt": "Rolo de plástico preto",
+      "en": "Black plastic sheeting",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-obra-05",
+      "pt": "Alicate universal",
+      "en": "Combination pliers",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-obra-06",
+      "pt": "Luvas de trabalho",
+      "en": "Work gloves",
+      "w": 480,
+      "h": 480
+     },
+     {
+      "img": "acessorios-obra-07",
+      "pt": "Balde metálico",
+      "en": "Metal bucket",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-obra-08",
+      "pt": "Mangueira de jardim",
+      "en": "Garden hose",
+      "w": 464,
+      "h": 305
+     }
+    ]
+   },
+   {
+    "id": "armazenamento-industrial",
+    "pt": "Segurança e armazenamento industrial",
+    "en": "Safety and industrial storage",
+    "dpt": "Bidões, contentores IBC, capacetes, galochas e coletes refletores.",
+    "den": "Drums, IBC containers, helmets, gumboots and reflective vests.",
+    "pages": [
+     27
+    ],
+    "items": [
+     {
+      "img": "armazenamento-industrial-01",
+      "pt": "Contentor IBC 1000 L",
+      "en": "1000 L IBC container",
+      "w": 705,
+      "h": 720
+     },
+     {
+      "img": "armazenamento-industrial-02",
+      "pt": "Bidões plásticos",
+      "en": "Plastic drums",
+      "w": 705,
+      "h": 720
+     },
+     {
+      "img": "armazenamento-industrial-03",
+      "pt": "Galochas de trabalho",
+      "en": "Work gumboots",
+      "w": 400,
+      "h": 400
+     },
+     {
+      "img": "armazenamento-industrial-04",
+      "pt": "Capacete de segurança",
+      "en": "Safety helmet",
+      "w": 697,
+      "h": 720
+     },
+     {
+      "img": "armazenamento-industrial-05",
+      "pt": "Coletes refletores",
+      "en": "Reflective vests",
+      "w": 720,
+      "h": 663
+     }
+    ]
+   },
+   {
+    "id": "ferramentas-electricas",
+    "pt": "Ferramentas eléctricas e industriais",
+    "en": "Power tools and industrial equipment",
+    "dpt": "Berbequins, serras, martelos demolidores, soldadura e lavadoras.",
+    "den": "Drills, saws, demolition hammers, welders and pressure washers.",
+    "pages": [
+     28
+    ],
+    "items": [
+     {
+      "img": "ferramentas-electricas-01",
+      "pt": "Serra circular a bateria",
+      "en": "Cordless circular saw",
+      "w": 380,
+      "h": 380
+     },
+     {
+      "img": "ferramentas-electricas-02",
+      "pt": "Berbequim eléctrico",
+      "en": "Electric drill",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "ferramentas-electricas-03",
+      "pt": "Martelo demolidor",
+      "en": "Demolition hammer",
+      "w": 480,
+      "h": 480
+     },
+     {
+      "img": "ferramentas-electricas-04",
+      "pt": "Máquina de soldar",
+      "en": "Welding machine",
+      "w": 640,
+      "h": 640
+     },
+     {
+      "img": "ferramentas-electricas-05",
+      "pt": "Lavadora de alta pressão",
+      "en": "Pressure washer",
+      "w": 584,
+      "h": 720
+     },
+     {
+      "img": "ferramentas-electricas-06",
+      "pt": "Enrolador de extensão",
+      "en": "Cable reel extension",
+      "w": 236,
+      "h": 228
+     }
+    ]
+   },
+   {
+    "id": "geradores",
+    "pt": "Geradores e energia",
+    "en": "Generators and power supply",
+    "dpt": "Geradores a gasolina e diesel, portáteis, insonorizados e de reboque.",
+    "den": "Petrol and diesel generators: portable, silent and trailer-mounted.",
+    "pages": [
+     29
+    ],
+    "items": [
+     {
+      "img": "geradores-01",
+      "pt": "Motobomba",
+      "en": "Water pump",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "geradores-02",
+      "pt": "Gerador a gasolina",
+      "en": "Petrol generator",
+      "w": 392,
+      "h": 400
+     },
+     {
+      "img": "geradores-03",
+      "pt": "Gerador portátil",
+      "en": "Portable generator",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "geradores-04",
+      "pt": "Gerador de reboque",
+      "en": "Trailer generator",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "geradores-05",
+      "pt": "Gerador diesel insonorizado",
+      "en": "Silent diesel generator",
+      "w": 500,
+      "h": 500
+     }
+    ]
+   },
+   {
+    "id": "andaimes",
+    "pt": "Andaimes e equipamento de acesso",
+    "en": "Scaffolding and access equipment",
+    "dpt": "Andaimes, escadotes e escadas extensíveis.",
+    "den": "Scaffolding, stepladders and extension ladders.",
+    "pages": [
+     30
+    ],
+    "items": [
+     {
+      "img": "andaimes-01",
+      "pt": "Andaime metálico",
+      "en": "Steel scaffolding",
+      "w": 695,
+      "h": 720
+     },
+     {
+      "img": "andaimes-02",
+      "pt": "Escadote de fibra",
+      "en": "Fibreglass stepladder",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "andaimes-03",
+      "pt": "Escada extensível",
+      "en": "Extension ladder",
+      "w": 716,
+      "h": 720
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "escritorio",
+  "n": "03",
+  "pt": "Mobiliário, Escritório e Informática",
+  "en": "Office Furniture, Supplies and IT",
+  "hero": "hero-escritorio",
+  "lead_pt": "Secretárias, cadeiras, arquivo, salas de reunião, cofres, impressão e informática para escritórios e instituições.",
+  "lead_en": "Desks, chairs, storage, meeting rooms, safes, printing and IT for offices and institutions.",
+  "subs": [
+   {
+    "id": "secretarias",
+    "pt": "Secretárias e postos de trabalho",
+    "en": "Desks and workstations",
+    "dpt": "Secretárias de direcção, operativas e em L.",
+    "den": "Executive, operator and L-shaped desks.",
+    "pages": [
+     33
+    ],
+    "items": [
+     {
+      "img": "secretarias-01",
+      "pt": "Secretária executiva com retorno",
+      "en": "Executive desk with return",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "secretarias-02",
+      "pt": "Secretária em L",
+      "en": "L-shaped desk",
+      "w": 467,
+      "h": 441
+     },
+     {
+      "img": "secretarias-03",
+      "pt": "Secretária branca em L",
+      "en": "White L-shaped desk",
+      "w": 600,
+      "h": 521
+     },
+     {
+      "img": "secretarias-04",
+      "pt": "Secretária de canto cinzenta",
+      "en": "Grey corner desk",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "secretarias-05",
+      "pt": "Posto de trabalho duplo",
+      "en": "Double workstation",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "secretarias-06",
+      "pt": "Secretária de direcção",
+      "en": "Director's desk",
+      "w": 552,
+      "h": 351
+     },
+     {
+      "img": "secretarias-07",
+      "pt": "Secretária com bloco de gavetas",
+      "en": "Desk with drawer unit",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "secretarias-08",
+      "pt": "Secretária operativa",
+      "en": "Operator desk",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "secretarias-09",
+      "pt": "Secretária compacta",
+      "en": "Compact desk",
+      "w": 654,
+      "h": 543
+     }
+    ]
+   },
+   {
+    "id": "cadeiras",
+    "pt": "Cadeiras de escritório",
+    "en": "Office chairs",
+    "dpt": "Cadeiras de direcção, operativas, ergonómicas e de visita.",
+    "den": "Executive, task, ergonomic and visitor chairs.",
+    "pages": [
+     34
+    ],
+    "items": [
+     {
+      "img": "cadeiras-01",
+      "pt": "Cadeira executiva em pele",
+      "en": "Leather executive chair",
+      "w": 452,
+      "h": 720
+     },
+     {
+      "img": "cadeiras-02",
+      "pt": "Cadeira de direcção",
+      "en": "Director's chair",
+      "w": 449,
+      "h": 720
+     },
+     {
+      "img": "cadeiras-03",
+      "pt": "Cadeira de presidente",
+      "en": "President chair",
+      "w": 466,
+      "h": 564
+     },
+     {
+      "img": "cadeiras-04",
+      "pt": "Cadeira operativa estofada",
+      "en": "Upholstered task chair",
+      "w": 580,
+      "h": 720
+     },
+     {
+      "img": "cadeiras-05",
+      "pt": "Cadeira ergonómica em rede",
+      "en": "Ergonomic mesh chair",
+      "w": 493,
+      "h": 720
+     },
+     {
+      "img": "cadeiras-06",
+      "pt": "Cadeira executiva com braços",
+      "en": "Executive chair with arms",
+      "w": 475,
+      "h": 720
+     },
+     {
+      "img": "cadeiras-07",
+      "pt": "Cadeira de visita",
+      "en": "Visitor chair",
+      "w": 530,
+      "h": 720
+     },
+     {
+      "img": "cadeiras-08",
+      "pt": "Cadeira de visita em madeira",
+      "en": "Wooden visitor chair",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cadeiras-09",
+      "pt": "Cadeira de conferência",
+      "en": "Conference chair",
+      "w": 552,
+      "h": 713
+     }
+    ]
+   },
+   {
+    "id": "arquivo",
+    "pt": "Arquivo e armazenamento",
+    "en": "Storage and filing",
+    "dpt": "Armários, estantes e arquivadores.",
+    "den": "Cabinets, bookcases and filing cabinets.",
+    "pages": [
+     35
+    ],
+    "items": [
+     {
+      "img": "arquivo-01",
+      "pt": "Armário alto com portas",
+      "en": "Tall cabinet with doors",
+      "w": 615,
+      "h": 720
+     },
+     {
+      "img": "arquivo-02",
+      "pt": "Estante com armário",
+      "en": "Bookcase with cabinet",
+      "w": 720,
+      "h": 677
+     },
+     {
+      "img": "arquivo-03",
+      "pt": "Estantes de escritório",
+      "en": "Office bookcases",
+      "w": 681,
+      "h": 720
+     },
+     {
+      "img": "arquivo-04",
+      "pt": "Aparador baixo",
+      "en": "Low credenza",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "arquivo-05",
+      "pt": "Módulo de arrumação",
+      "en": "Storage unit",
+      "w": 580,
+      "h": 720
+     },
+     {
+      "img": "arquivo-06",
+      "pt": "Estante metálica",
+      "en": "Metal shelving",
+      "w": 372,
+      "h": 720
+     },
+     {
+      "img": "arquivo-07",
+      "pt": "Arquivador de gavetas",
+      "en": "Filing cabinet",
+      "w": 590,
+      "h": 720
+     },
+     {
+      "img": "arquivo-08",
+      "pt": "Armário de portas de correr",
+      "en": "Sliding door cabinet",
+      "w": 480,
+      "h": 720
+     },
+     {
+      "img": "arquivo-09",
+      "pt": "Armário metálico preto",
+      "en": "Black steel cabinet",
+      "w": 542,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "reuniao",
+    "pt": "Mesas de reunião",
+    "en": "Meeting tables",
+    "dpt": "Mesas de reunião, conferência e bancadas colaborativas.",
+    "den": "Meeting and conference tables and collaborative benches.",
+    "pages": [
+     36
+    ],
+    "items": [
+     {
+      "img": "reuniao-01",
+      "pt": "Mesa de reunião",
+      "en": "Meeting table",
+      "w": 689,
+      "h": 660
+     },
+     {
+      "img": "reuniao-02",
+      "pt": "Mesa de reunião de design",
+      "en": "Designer meeting table",
+      "w": 711,
+      "h": 473
+     },
+     {
+      "img": "reuniao-03",
+      "pt": "Mesa de reunião rectangular",
+      "en": "Rectangular meeting table",
+      "w": 693,
+      "h": 508
+     },
+     {
+      "img": "reuniao-04",
+      "pt": "Mesas de conferência grandes",
+      "en": "Large conference tables",
+      "w": 720,
+      "h": 640
+     },
+     {
+      "img": "reuniao-05",
+      "pt": "Mesa em vidro",
+      "en": "Glass table",
+      "w": 581,
+      "h": 548
+     },
+     {
+      "img": "reuniao-06",
+      "pt": "Bancada colaborativa com divisórias",
+      "en": "Bench desk with screens",
+      "w": 600,
+      "h": 527
+     },
+     {
+      "img": "reuniao-07",
+      "pt": "Bancada de trabalho partilhada",
+      "en": "Shared bench desk",
+      "w": 606,
+      "h": 484
+     }
+    ]
+   },
+   {
+    "id": "recepcao",
+    "pt": "Recepção e lounge",
+    "en": "Reception and lounge",
+    "dpt": "Balcões de recepção modernos e áreas de espera.",
+    "den": "Modern reception desks and waiting areas.",
+    "pages": [
+     37
+    ],
+    "items": [
+     {
+      "img": "recepcao-01",
+      "pt": "Recepção completa",
+      "en": "Complete reception area",
+      "w": 709,
+      "h": 437
+     },
+     {
+      "img": "recepcao-02",
+      "pt": "Balcão de recepção",
+      "en": "Reception counter",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "recepcao-03",
+      "pt": "Balcão de recepção curvo",
+      "en": "Curved reception desk",
+      "w": 561,
+      "h": 476
+     },
+     {
+      "img": "recepcao-04",
+      "pt": "Balcão de recepção cinzento",
+      "en": "Grey reception desk",
+      "w": 600,
+      "h": 600
+     },
+     {
+      "img": "recepcao-05",
+      "pt": "Balcão de recepção em madeira",
+      "en": "Wooden reception desk",
+      "w": 464,
+      "h": 440
+     },
+     {
+      "img": "recepcao-06",
+      "pt": "Balcão de recepção moderno",
+      "en": "Modern reception desk",
+      "w": 694,
+      "h": 638
+     },
+     {
+      "img": "recepcao-07",
+      "pt": "Balcão de recepção branco e madeira",
+      "en": "White and wood reception desk",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "cofres",
+    "pt": "Armários metálicos e cofres",
+    "en": "Metal cabinets and safes",
+    "dpt": "Cacifos, armários metálicos e cofres de segurança.",
+    "den": "Lockers, steel cabinets and security safes.",
+    "pages": [
+     38
+    ],
+    "items": [
+     {
+      "img": "cofres-01",
+      "pt": "Cacifos metálicos",
+      "en": "Metal lockers",
+      "w": 376,
+      "h": 658
+     },
+     {
+      "img": "cofres-02",
+      "pt": "Cacifos de 8 portas",
+      "en": "8-door lockers",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cofres-03",
+      "pt": "Cofre forte",
+      "en": "Strongroom safe",
+      "w": 359,
+      "h": 720
+     },
+     {
+      "img": "cofres-04",
+      "pt": "Cofre à prova de fogo",
+      "en": "Fireproof safe",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cofres-05",
+      "pt": "Cofre digital",
+      "en": "Digital safe",
+      "w": 720,
+      "h": 666
+     }
+    ]
+   },
+   {
+    "id": "acessorios-escritorio",
+    "pt": "Acessórios de escritório",
+    "en": "Office accessories",
+    "dpt": "Pastas, organizadores, candeeiros, quadros e consumíveis.",
+    "den": "Files, organisers, lamps, boards and consumables.",
+    "pages": [
+     39
+    ],
+    "items": [
+     {
+      "img": "acessorios-escritorio-01",
+      "pt": "Organizadores de secretária",
+      "en": "Desk organisers",
+      "w": 510,
+      "h": 486
+     },
+     {
+      "img": "acessorios-escritorio-02",
+      "pt": "Pastas de arquivo",
+      "en": "Lever arch files",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-escritorio-03",
+      "pt": "Agrafador e furador",
+      "en": "Stapler and punch",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-escritorio-04",
+      "pt": "Candeeiro articulado",
+      "en": "Adjustable desk lamp",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "acessorios-escritorio-05",
+      "pt": "Candeeiro de secretária",
+      "en": "Desk lamp",
+      "w": 482,
+      "h": 720
+     },
+     {
+      "img": "acessorios-escritorio-06",
+      "pt": "Quadro branco móvel",
+      "en": "Mobile whiteboard",
+      "w": 594,
+      "h": 720
+     },
+     {
+      "img": "acessorios-escritorio-07",
+      "pt": "Caixote do lixo com pedal",
+      "en": "Pedal bin",
+      "w": 629,
+      "h": 720
+     },
+     {
+      "img": "acessorios-escritorio-08",
+      "pt": "Cesto de papéis em rede",
+      "en": "Mesh waste bin",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "acessorios-escritorio-09",
+      "pt": "Suporte de fita-cola",
+      "en": "Tape dispenser",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "impressao",
+    "pt": "Impressão e documentos",
+    "en": "Printing and documents",
+    "dpt": "Impressoras, multifunções, fotocopiadoras e destruidoras.",
+    "den": "Printers, multifunction devices, copiers and shredders.",
+    "pages": [
+     40
+    ],
+    "items": [
+     {
+      "img": "impressao-01",
+      "pt": "Destruidora de papel",
+      "en": "Paper shredder",
+      "w": 621,
+      "h": 720
+     },
+     {
+      "img": "impressao-02",
+      "pt": "Impressora multifunções laser",
+      "en": "Laser multifunction printer",
+      "w": 500,
+      "h": 471
+     },
+     {
+      "img": "impressao-03",
+      "pt": "Fotocopiadora profissional",
+      "en": "Professional photocopier",
+      "w": 480,
+      "h": 462
+     },
+     {
+      "img": "impressao-04",
+      "pt": "Multifunções jacto de tinta",
+      "en": "Inkjet multifunction",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "impressao-05",
+      "pt": "Impressora de tanque de tinta",
+      "en": "Ink tank printer",
+      "w": 500,
+      "h": 375
+     },
+     {
+      "img": "impressao-06",
+      "pt": "Impressora compacta",
+      "en": "Compact printer",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "impressao-07",
+      "pt": "Multifunções a cores",
+      "en": "Colour multifunction",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "impressao-08",
+      "pt": "Impressora doméstica",
+      "en": "Home printer",
+      "w": 600,
+      "h": 440
+     }
+    ]
+   },
+   {
+    "id": "desktops",
+    "pt": "Computadores desktop",
+    "en": "Desktop computers",
+    "dpt": "Desktops e all-in-one para escritório e alto desempenho.",
+    "den": "Office, all-in-one and high-performance desktops.",
+    "pages": [
+     41
+    ],
+    "items": [
+     {
+      "img": "desktops-01",
+      "pt": "Computador de secretária",
+      "en": "Desktop computer",
+      "w": 706,
+      "h": 720
+     },
+     {
+      "img": "desktops-02",
+      "pt": "Computador com monitor",
+      "en": "Desktop with monitor",
+      "w": 450,
+      "h": 450
+     },
+     {
+      "img": "desktops-03",
+      "pt": "Computador empresarial",
+      "en": "Business desktop",
+      "w": 700,
+      "h": 700
+     },
+     {
+      "img": "desktops-04",
+      "pt": "Computador all-in-one",
+      "en": "All-in-one computer",
+      "w": 679,
+      "h": 531
+     },
+     {
+      "img": "desktops-05",
+      "pt": "Computador gaming",
+      "en": "Gaming computer",
+      "w": 692,
+      "h": 720
+     },
+     {
+      "img": "desktops-06",
+      "pt": "Computador de alto desempenho",
+      "en": "High-performance desktop",
+      "w": 522,
+      "h": 522
+     },
+     {
+      "img": "desktops-07",
+      "pt": "iMac",
+      "en": "iMac",
+      "w": 720,
+      "h": 663
+     },
+     {
+      "img": "desktops-08",
+      "pt": "Kit computador e monitor",
+      "en": "Desktop and monitor kit",
+      "w": 420,
+      "h": 420
+     },
+     {
+      "img": "desktops-09",
+      "pt": "Computador de escritório",
+      "en": "Office desktop",
+      "w": 720,
+      "h": 541
+     }
+    ]
+   },
+   {
+    "id": "portateis",
+    "pt": "Portáteis",
+    "en": "Laptops",
+    "dpt": "Core i3, i5 e i7, SSD rápido e ecrã Full HD.",
+    "den": "Core i3, i5 and i7, fast SSD and Full HD display.",
+    "pages": [
+     42
+    ],
+    "items": [
+     {
+      "img": "portateis-01",
+      "pt": "Portátil convertível",
+      "en": "Convertible laptop",
+      "w": 720,
+      "h": 648
+     },
+     {
+      "img": "portateis-02",
+      "pt": "Portátil ultrafino",
+      "en": "Ultra-thin laptop",
+      "w": 700,
+      "h": 700
+     },
+     {
+      "img": "portateis-03",
+      "pt": "Portátil Lenovo",
+      "en": "Lenovo laptop",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "portateis-04",
+      "pt": "Portátil prateado",
+      "en": "Silver laptop",
+      "w": 720,
+      "h": 525
+     },
+     {
+      "img": "portateis-05",
+      "pt": "MacBook",
+      "en": "MacBook",
+      "w": 591,
+      "h": 592
+     },
+     {
+      "img": "portateis-06",
+      "pt": "Portátil LG",
+      "en": "LG laptop",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "portateis-07",
+      "pt": "Portátil Windows",
+      "en": "Windows laptop",
+      "w": 716,
+      "h": 659
+     }
+    ]
+   },
+   {
+    "id": "monitores",
+    "pt": "Monitores e acessórios",
+    "en": "Monitors and accessories",
+    "dpt": "Monitores, teclados e ratos.",
+    "den": "Monitors, keyboards and mice.",
+    "pages": [
+     43
+    ],
+    "items": [
+     {
+      "img": "monitores-01",
+      "pt": "Monitor LED",
+      "en": "LED monitor",
+      "w": 500,
+      "h": 436
+     },
+     {
+      "img": "monitores-02",
+      "pt": "Monitor ultra-wide",
+      "en": "Ultra-wide monitor",
+      "w": 600,
+      "h": 424
+     },
+     {
+      "img": "monitores-03",
+      "pt": "Monitor profissional",
+      "en": "Professional monitor",
+      "w": 720,
+      "h": 677
+     },
+     {
+      "img": "monitores-04",
+      "pt": "Teclado sem fios",
+      "en": "Wireless keyboard",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "monitores-05",
+      "pt": "Teclado e rato",
+      "en": "Keyboard and mouse",
+      "w": 720,
+      "h": 652
+     },
+     {
+      "img": "monitores-06",
+      "pt": "Teclado mecânico",
+      "en": "Mechanical keyboard",
+      "w": 600,
+      "h": 400
+     },
+     {
+      "img": "monitores-07",
+      "pt": "Rato com fio",
+      "en": "Wired mouse",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "monitores-08",
+      "pt": "Rato sem fios",
+      "en": "Wireless mouse",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "monitores-09",
+      "pt": "Rato ergonómico",
+      "en": "Ergonomic mouse",
+      "w": 576,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "rede-av",
+    "pt": "Rede, áudio e vídeo",
+    "en": "Networking, audio and video",
+    "dpt": "Colunas, webcams, projectores e routers.",
+    "den": "Speakers, webcams, projectors and routers.",
+    "pages": [
+     44
+    ],
+    "items": [
+     {
+      "img": "rede-av-01",
+      "pt": "Colunas de computador Bose",
+      "en": "Bose computer speakers",
+      "w": 266,
+      "h": 250
+     },
+     {
+      "img": "rede-av-02",
+      "pt": "Colunas de secretária",
+      "en": "Desktop speakers",
+      "w": 497,
+      "h": 463
+     },
+     {
+      "img": "rede-av-03",
+      "pt": "Colunas USB",
+      "en": "USB speakers",
+      "w": 678,
+      "h": 720
+     },
+     {
+      "img": "rede-av-04",
+      "pt": "Webcam Full HD",
+      "en": "Full HD webcam",
+      "w": 291,
+      "h": 320
+     },
+     {
+      "img": "rede-av-05",
+      "pt": "Webcam compacta",
+      "en": "Compact webcam",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "rede-av-06",
+      "pt": "Webcam 4K",
+      "en": "4K webcam",
+      "w": 523,
+      "h": 720
+     },
+     {
+      "img": "rede-av-07",
+      "pt": "Projector multimédia",
+      "en": "Multimedia projector",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "rede-av-08",
+      "pt": "Projector profissional",
+      "en": "Professional projector",
+      "w": 450,
+      "h": 450
+     },
+     {
+      "img": "rede-av-09",
+      "pt": "Projector de escritório",
+      "en": "Office projector",
+      "w": 720,
+      "h": 434
+     },
+     {
+      "img": "rede-av-10",
+      "pt": "Router Wi-Fi",
+      "en": "Wi-Fi router",
+      "w": 652,
+      "h": 490
+     },
+     {
+      "img": "rede-av-11",
+      "pt": "Router TP-Link",
+      "en": "TP-Link router",
+      "w": 579,
+      "h": 527
+     },
+     {
+      "img": "rede-av-12",
+      "pt": "Router gaming",
+      "en": "Gaming router",
+      "w": 720,
+      "h": 687
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eletrodomesticos",
+  "n": "04",
+  "pt": "Eletrodomésticos",
+  "en": "Home Appliances",
+  "hero": "hero-eletro",
+  "lead_pt": "Frio, cozinha, lavandaria, climatização e TV para casas, hotéis, escritórios e projectos.",
+  "lead_en": "Refrigeration, cooking, laundry, air conditioning and TV for homes, hotels, offices and projects.",
+  "subs": [
+   {
+    "id": "refrigeracao",
+    "pt": "Refrigeração",
+    "en": "Refrigeration",
+    "dpt": "Frigoríficos, side-by-side e arcas congeladoras.",
+    "den": "Fridges, side-by-side and chest freezers.",
+    "pages": [
+     47,
+     48
+    ],
+    "items": [
+     {
+      "img": "refrigeracao-01",
+      "pt": "Frigorífico side-by-side preto",
+      "en": "Black side-by-side fridge",
+      "w": 316,
+      "h": 530
+     },
+     {
+      "img": "refrigeracao-02",
+      "pt": "Frigorífico de portas francesas",
+      "en": "French door fridge",
+      "w": 526,
+      "h": 720
+     },
+     {
+      "img": "refrigeracao-03",
+      "pt": "Frigorífico inox de portas francesas",
+      "en": "Stainless French door fridge",
+      "w": 480,
+      "h": 720
+     },
+     {
+      "img": "refrigeracao-04",
+      "pt": "Frigorífico side-by-side inox",
+      "en": "Stainless side-by-side fridge",
+      "w": 427,
+      "h": 720
+     },
+     {
+      "img": "refrigeracao-05",
+      "pt": "Frigorífico combinado preto",
+      "en": "Black fridge-freezer",
+      "w": 285,
+      "h": 515
+     },
+     {
+      "img": "refrigeracao-06",
+      "pt": "Frigorífico combinado inox",
+      "en": "Stainless fridge-freezer",
+      "w": 397,
+      "h": 720
+     },
+     {
+      "img": "refrigeracao-07",
+      "pt": "Arca congeladora horizontal",
+      "en": "Chest freezer",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "refrigeracao-08",
+      "pt": "Arca congeladora dupla",
+      "en": "Double chest freezer",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "refrigeracao-09",
+      "pt": "Arca congeladora pequena",
+      "en": "Small chest freezer",
+      "w": 720,
+      "h": 697
+     },
+     {
+      "img": "refrigeracao-10",
+      "pt": "Arca congeladora grande",
+      "en": "Large chest freezer",
+      "w": 720,
+      "h": 568
+     },
+     {
+      "img": "refrigeracao-11",
+      "pt": "Arca com portas de vidro",
+      "en": "Glass-top chest freezer",
+      "w": 720,
+      "h": 613
+     }
+    ]
+   },
+   {
+    "id": "placas",
+    "pt": "Placas a gás e eléctricas",
+    "en": "Gas and electric hobs",
+    "dpt": "Placas de encastrar a gás, vitrocerâmicas e de indução.",
+    "den": "Built-in gas, ceramic and induction hobs.",
+    "pages": [
+     49
+    ],
+    "items": [
+     {
+      "img": "placas-01",
+      "pt": "Placa mista vitrocerâmica e gás",
+      "en": "Mixed ceramic and gas hob",
+      "w": 720,
+      "h": 644
+     },
+     {
+      "img": "placas-02",
+      "pt": "Placa de indução",
+      "en": "Induction hob",
+      "w": 679,
+      "h": 599
+     },
+     {
+      "img": "placas-03",
+      "pt": "Placa a gás em vidro",
+      "en": "Glass gas hob",
+      "w": 618,
+      "h": 445
+     },
+     {
+      "img": "placas-04",
+      "pt": "Placa mista indução e gás",
+      "en": "Mixed induction and gas hob",
+      "w": 700,
+      "h": 648
+     },
+     {
+      "img": "placas-05",
+      "pt": "Placa a gás inox",
+      "en": "Stainless gas hob",
+      "w": 720,
+      "h": 471
+     },
+     {
+      "img": "placas-06",
+      "pt": "Placa a gás de duas bocas",
+      "en": "Two-burner gas hob",
+      "w": 720,
+      "h": 427
+     }
+    ]
+   },
+   {
+    "id": "fogoes",
+    "pt": "Fogões a gás e mistos",
+    "en": "Gas and hybrid cookers",
+    "dpt": "Fogões de 4 a 6 bocas com forno.",
+    "den": "4 to 6 burner cookers with oven.",
+    "pages": [
+     50
+    ],
+    "items": [
+     {
+      "img": "fogoes-01",
+      "pt": "Fogão de 6 bocas preto",
+      "en": "Black 6-burner cooker",
+      "w": 554,
+      "h": 614
+     },
+     {
+      "img": "fogoes-02",
+      "pt": "Fogão profissional inox",
+      "en": "Professional stainless cooker",
+      "w": 654,
+      "h": 720
+     },
+     {
+      "img": "fogoes-03",
+      "pt": "Fogão de 4 bocas",
+      "en": "4-burner cooker",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "fogoes-04",
+      "pt": "Fogão misto de 6 bocas",
+      "en": "6-burner hybrid cooker",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "fornos",
+    "pt": "Fornos",
+    "en": "Ovens",
+    "dpt": "Fornos de encastrar eléctricos e multifunções.",
+    "den": "Built-in electric and multifunction ovens.",
+    "pages": [
+     51
+    ],
+    "items": [
+     {
+      "img": "fornos-01",
+      "pt": "Forno de encastre preto",
+      "en": "Black built-in oven",
+      "w": 720,
+      "h": 546
+     },
+     {
+      "img": "fornos-02",
+      "pt": "Forno multifunções",
+      "en": "Multifunction oven",
+      "w": 615,
+      "h": 461
+     },
+     {
+      "img": "fornos-03",
+      "pt": "Forno de encastre inox",
+      "en": "Stainless built-in oven",
+      "w": 720,
+      "h": 546
+     },
+     {
+      "img": "fornos-04",
+      "pt": "Forno duplo de encastre",
+      "en": "Double built-in oven",
+      "w": 404,
+      "h": 720
+     },
+     {
+      "img": "fornos-05",
+      "pt": "Forno compacto",
+      "en": "Compact oven",
+      "w": 720,
+      "h": 679
+     }
+    ]
+   },
+   {
+    "id": "micro-ondas",
+    "pt": "Micro-ondas",
+    "en": "Microwaves",
+    "dpt": "De bancada, digitais e com grelhador.",
+    "den": "Countertop, digital and grill microwaves.",
+    "pages": [
+     52
+    ],
+    "items": [
+     {
+      "img": "micro-ondas-01",
+      "pt": "Micro-ondas preto",
+      "en": "Black microwave",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "micro-ondas-02",
+      "pt": "Micro-ondas com grelhador",
+      "en": "Microwave with grill",
+      "w": 716,
+      "h": 720
+     },
+     {
+      "img": "micro-ondas-03",
+      "pt": "Micro-ondas digital",
+      "en": "Digital microwave",
+      "w": 720,
+      "h": 638
+     },
+     {
+      "img": "micro-ondas-04",
+      "pt": "Micro-ondas espelhado",
+      "en": "Mirror-finish microwave",
+      "w": 716,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "pequenos-eletro",
+    "pt": "Pequenos eletrodomésticos",
+    "en": "Small kitchen appliances",
+    "dpt": "Liquidificadores, batedeiras e varinhas mágicas.",
+    "den": "Blenders, mixers and hand blenders.",
+    "pages": [
+     53,
+     54
+    ],
+    "items": [
+     {
+      "img": "pequenos-eletro-01",
+      "pt": "Liquidificador",
+      "en": "Blender",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "pequenos-eletro-02",
+      "pt": "Liquidificador profissional",
+      "en": "Professional blender",
+      "w": 479,
+      "h": 720
+     },
+     {
+      "img": "pequenos-eletro-03",
+      "pt": "Liquidificador Philips",
+      "en": "Philips blender",
+      "w": 428,
+      "h": 634
+     },
+     {
+      "img": "pequenos-eletro-04",
+      "pt": "Liquidificador com moinho",
+      "en": "Blender with grinder",
+      "w": 640,
+      "h": 640
+     },
+     {
+      "img": "pequenos-eletro-05",
+      "pt": "Liquidificador de vidro",
+      "en": "Glass blender",
+      "w": 525,
+      "h": 707
+     },
+     {
+      "img": "pequenos-eletro-06",
+      "pt": "Liquidificador inox",
+      "en": "Stainless blender",
+      "w": 478,
+      "h": 720
+     },
+     {
+      "img": "pequenos-eletro-07",
+      "pt": "Batedeira planetária",
+      "en": "Stand mixer",
+      "w": 654,
+      "h": 720
+     },
+     {
+      "img": "pequenos-eletro-08",
+      "pt": "Batedeira com taça",
+      "en": "Mixer with bowl",
+      "w": 483,
+      "h": 500
+     },
+     {
+      "img": "pequenos-eletro-09",
+      "pt": "Varinha mágica com acessórios",
+      "en": "Hand blender set",
+      "w": 546,
+      "h": 720
+     },
+     {
+      "img": "pequenos-eletro-10",
+      "pt": "Batedeira de mão",
+      "en": "Hand mixer",
+      "w": 600,
+      "h": 600
+     }
+    ]
+   },
+   {
+    "id": "cafe",
+    "pt": "Máquinas de café",
+    "en": "Coffee machines",
+    "dpt": "Máquinas de expresso e cafeteiras de filtro.",
+    "den": "Espresso machines and filter coffee makers.",
+    "pages": [
+     55
+    ],
+    "items": [
+     {
+      "img": "cafe-01",
+      "pt": "Máquina de café expresso inox",
+      "en": "Stainless espresso machine",
+      "w": 679,
+      "h": 679
+     },
+     {
+      "img": "cafe-02",
+      "pt": "Máquina de café expresso",
+      "en": "Espresso machine",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cafe-03",
+      "pt": "Cafeteira eléctrica",
+      "en": "Electric coffee maker",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cafe-04",
+      "pt": "Cafeteira compacta",
+      "en": "Compact coffee maker",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "cafe-05",
+      "pt": "Cafeteira inox",
+      "en": "Stainless coffee maker",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cafe-06",
+      "pt": "Cafeteira de filtro",
+      "en": "Filter coffee maker",
+      "w": 542,
+      "h": 536
+     }
+    ]
+   },
+   {
+    "id": "torradeiras",
+    "pt": "Torradeiras e sanduicheiras",
+    "en": "Toasters and sandwich makers",
+    "dpt": "Torradeiras, grelhadores e sanduicheiras.",
+    "den": "Toasters, grills and sandwich makers.",
+    "pages": [
+     56
+    ],
+    "items": [
+     {
+      "img": "torradeiras-01",
+      "pt": "Grelhador de sanduíches",
+      "en": "Sandwich grill",
+      "w": 405,
+      "h": 407
+     },
+     {
+      "img": "torradeiras-02",
+      "pt": "Sanduicheira e waffles",
+      "en": "Sandwich and waffle maker",
+      "w": 720,
+      "h": 619
+     },
+     {
+      "img": "torradeiras-03",
+      "pt": "Torradeira preta",
+      "en": "Black toaster",
+      "w": 720,
+      "h": 692
+     },
+     {
+      "img": "torradeiras-04",
+      "pt": "Torradeira inox clássica",
+      "en": "Classic stainless toaster",
+      "w": 720,
+      "h": 560
+     },
+     {
+      "img": "torradeiras-05",
+      "pt": "Torradeira moderna",
+      "en": "Modern toaster",
+      "w": 720,
+      "h": 622
+     }
+    ]
+   },
+   {
+    "id": "chaleiras",
+    "pt": "Chaleiras eléctricas",
+    "en": "Electric kettles",
+    "dpt": "Chaleiras em inox e plástico, rápidas e seguras.",
+    "den": "Fast and safe stainless and plastic kettles.",
+    "pages": [
+     57
+    ],
+    "items": [
+     {
+      "img": "chaleiras-01",
+      "pt": "Chaleira eléctrica inox",
+      "en": "Stainless electric kettle",
+      "w": 621,
+      "h": 684
+     },
+     {
+      "img": "chaleiras-02",
+      "pt": "Chaleira inox escovado",
+      "en": "Brushed steel kettle",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "chaleiras-03",
+      "pt": "Chaleira preta",
+      "en": "Black kettle",
+      "w": 612,
+      "h": 720
+     },
+     {
+      "img": "chaleiras-04",
+      "pt": "Chaleira com luz",
+      "en": "Illuminated kettle",
+      "w": 698,
+      "h": 698
+     },
+     {
+      "img": "chaleiras-05",
+      "pt": "Chaleira com visor",
+      "en": "Kettle with water window",
+      "w": 555,
+      "h": 720
+     },
+     {
+      "img": "chaleiras-06",
+      "pt": "Chaleira clássica",
+      "en": "Classic kettle",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "cubas",
+    "pt": "Cubas de cozinha",
+    "en": "Kitchen sinks",
+    "dpt": "Cubas simples e duplas em inox e preto.",
+    "den": "Single and double sinks in stainless steel and black.",
+    "pages": [
+     58
+    ],
+    "items": [
+     {
+      "img": "cubas-01",
+      "pt": "Cuba dupla inox",
+      "en": "Double stainless sink",
+      "w": 483,
+      "h": 400
+     },
+     {
+      "img": "cubas-02",
+      "pt": "Cuba preta com escorredor",
+      "en": "Black sink with drainer",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "cubas-03",
+      "pt": "Cuba dupla com torneira",
+      "en": "Double sink with tap",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "cubas-04",
+      "pt": "Cuba dupla preta",
+      "en": "Black double sink",
+      "w": 600,
+      "h": 551
+     },
+     {
+      "img": "cubas-05",
+      "pt": "Cuba dupla com acessórios",
+      "en": "Double sink with accessories",
+      "w": 600,
+      "h": 600
+     },
+     {
+      "img": "cubas-06",
+      "pt": "Cuba simples preta",
+      "en": "Single black sink",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "loica",
+    "pt": "Máquinas de lavar loiça",
+    "en": "Dishwashers",
+    "dpt": "De encastrar e de livre instalação.",
+    "den": "Built-in and freestanding.",
+    "pages": [
+     59
+    ],
+    "items": [
+     {
+      "img": "loica-01",
+      "pt": "Máquina de lavar loiça compacta",
+      "en": "Compact dishwasher",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "loica-02",
+      "pt": "Máquina de lavar loiça inox",
+      "en": "Stainless dishwasher",
+      "w": 538,
+      "h": 720
+     },
+     {
+      "img": "loica-03",
+      "pt": "Máquina de lavar loiça aberta",
+      "en": "Dishwasher open view",
+      "w": 563,
+      "h": 720
+     },
+     {
+      "img": "loica-04",
+      "pt": "Máquina de lavar loiça",
+      "en": "Dishwasher",
+      "w": 550,
+      "h": 704
+     }
+    ]
+   },
+   {
+    "id": "lavar-roupa",
+    "pt": "Máquinas de lavar e secar roupa",
+    "en": "Washing machines and dryers",
+    "dpt": "Carga frontal e superior, lavar e secar.",
+    "den": "Front and top load, washer dryers and dryers.",
+    "pages": [
+     60
+    ],
+    "items": [
+     {
+      "img": "lavar-roupa-01",
+      "pt": "Máquina de lavar roupa frontal",
+      "en": "Front-load washing machine",
+      "w": 670,
+      "h": 582
+     },
+     {
+      "img": "lavar-roupa-02",
+      "pt": "Máquina de lavar e secar",
+      "en": "Washer dryer",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "lavar-roupa-03",
+      "pt": "Máquina de lavar cinzenta",
+      "en": "Grey washing machine",
+      "w": 492,
+      "h": 720
+     },
+     {
+      "img": "lavar-roupa-04",
+      "pt": "Máquina de secar roupa",
+      "en": "Tumble dryer",
+      "w": 460,
+      "h": 570
+     },
+     {
+      "img": "lavar-roupa-05",
+      "pt": "Máquina de carga superior",
+      "en": "Top-load washing machine",
+      "w": 692,
+      "h": 692
+     },
+     {
+      "img": "lavar-roupa-06",
+      "pt": "Máquina de lavar industrial",
+      "en": "Commercial washing machine",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "aspiradores",
+    "pt": "Aspiradores",
+    "en": "Vacuum cleaners",
+    "dpt": "Aspiradores de trenó e sem saco.",
+    "den": "Cylinder and bagless vacuum cleaners.",
+    "pages": [
+     61
+    ],
+    "items": [
+     {
+      "img": "aspiradores-01",
+      "pt": "Aspirador vermelho",
+      "en": "Red vacuum cleaner",
+      "w": 434,
+      "h": 720
+     },
+     {
+      "img": "aspiradores-02",
+      "pt": "Aspirador sem saco",
+      "en": "Bagless vacuum cleaner",
+      "w": 490,
+      "h": 620
+     },
+     {
+      "img": "aspiradores-03",
+      "pt": "Aspirador compacto",
+      "en": "Compact vacuum cleaner",
+      "w": 610,
+      "h": 720
+     },
+     {
+      "img": "aspiradores-04",
+      "pt": "Aspirador de trenó",
+      "en": "Cylinder vacuum cleaner",
+      "w": 561,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "ferros",
+    "pt": "Ferros eléctricos",
+    "en": "Electric irons",
+    "dpt": "Ferros a vapor, secos e estações de engomar.",
+    "den": "Steam irons, dry irons and steam stations.",
+    "pages": [
+     62
+    ],
+    "items": [
+     {
+      "img": "ferros-01",
+      "pt": "Ferro a vapor branco",
+      "en": "White steam iron",
+      "w": 679,
+      "h": 632
+     },
+     {
+      "img": "ferros-02",
+      "pt": "Ferro a vapor",
+      "en": "Steam iron",
+      "w": 439,
+      "h": 429
+     },
+     {
+      "img": "ferros-03",
+      "pt": "Estação de engomar",
+      "en": "Steam generator iron",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "ferros-04",
+      "pt": "Ferro seco",
+      "en": "Dry iron",
+      "w": 680,
+      "h": 680
+     }
+    ]
+   },
+   {
+    "id": "ar-condicionado",
+    "pt": "Ar condicionado",
+    "en": "Air conditioning",
+    "dpt": "Split, multi-split, cassete, coluna e portáteis.",
+    "den": "Split, multi-split, cassette, floor-standing and portable.",
+    "pages": [
+     63,
+     64,
+     65
+    ],
+    "items": [
+     {
+      "img": "ar-condicionado-01",
+      "pt": "Ar condicionado split LG",
+      "en": "LG split air conditioner",
+      "w": 720,
+      "h": 651
+     },
+     {
+      "img": "ar-condicionado-02",
+      "pt": "Ar condicionado split Gree",
+      "en": "Gree split air conditioner",
+      "w": 720,
+      "h": 653
+     },
+     {
+      "img": "ar-condicionado-03",
+      "pt": "Ar condicionado inverter",
+      "en": "Inverter air conditioner",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "ar-condicionado-04",
+      "pt": "Ar condicionado split",
+      "en": "Split air conditioner",
+      "w": 720,
+      "h": 653
+     },
+     {
+      "img": "ar-condicionado-05",
+      "pt": "Ar condicionado multi-split",
+      "en": "Multi-split air conditioner",
+      "w": 720,
+      "h": 715
+     },
+     {
+      "img": "ar-condicionado-06",
+      "pt": "Ar condicionado de tecto",
+      "en": "Ceiling air conditioner",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "ar-condicionado-07",
+      "pt": "Ar condicionado de coluna",
+      "en": "Floor-standing air conditioner",
+      "w": 594,
+      "h": 647
+     },
+     {
+      "img": "ar-condicionado-08",
+      "pt": "Ar condicionado cassete",
+      "en": "Cassette air conditioner",
+      "w": 720,
+      "h": 712
+     },
+     {
+      "img": "ar-condicionado-09",
+      "pt": "Ar condicionado portátil",
+      "en": "Portable air conditioner",
+      "w": 338,
+      "h": 450
+     },
+     {
+      "img": "ar-condicionado-10",
+      "pt": "Ar condicionado portátil compacto",
+      "en": "Compact portable air conditioner",
+      "w": 567,
+      "h": 720
+     },
+     {
+      "img": "ar-condicionado-11",
+      "pt": "Climatizador evaporativo",
+      "en": "Evaporative air cooler",
+      "w": 500,
+      "h": 454
+     },
+     {
+      "img": "ar-condicionado-12",
+      "pt": "Desumidificador",
+      "en": "Dehumidifier",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "ventoinhas",
+    "pt": "Ventoinhas",
+    "en": "Fans",
+    "dpt": "De pé, mesa, parede e industriais.",
+    "den": "Standing, desk, wall and industrial fans.",
+    "pages": [
+     66
+    ],
+    "items": [
+     {
+      "img": "ventoinhas-01",
+      "pt": "Ventoinha de pé",
+      "en": "Standing fan",
+      "w": 510,
+      "h": 720
+     },
+     {
+      "img": "ventoinhas-02",
+      "pt": "Ventoinha industrial",
+      "en": "Industrial fan",
+      "w": 462,
+      "h": 500
+     },
+     {
+      "img": "ventoinhas-03",
+      "pt": "Ventoinha de mesa",
+      "en": "Desk fan",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "ventoinhas-04",
+      "pt": "Ventoinha de mesa preta",
+      "en": "Black desk fan",
+      "w": 352,
+      "h": 352
+     },
+     {
+      "img": "ventoinhas-05",
+      "pt": "Ventoinha de parede",
+      "en": "Wall fan",
+      "w": 687,
+      "h": 716
+     },
+     {
+      "img": "ventoinhas-06",
+      "pt": "Ventoinha de parede com comando",
+      "en": "Wall fan with remote",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "smart-tv",
+    "pt": "Smart TV",
+    "en": "Smart TV",
+    "dpt": "Televisores Smart de 32 a 75 polegadas.",
+    "den": "Smart TVs from 32 to 75 inches.",
+    "pages": [
+     67,
+     68
+    ],
+    "items": [
+     {
+      "img": "smart-tv-01",
+      "pt": "Smart TV Samsung 75\"",
+      "en": "Samsung 75\" Smart TV",
+      "w": 612,
+      "h": 437
+     },
+     {
+      "img": "smart-tv-02",
+      "pt": "Smart TV LG 65\"",
+      "en": "LG 65\" Smart TV",
+      "w": 617,
+      "h": 375
+     },
+     {
+      "img": "smart-tv-03",
+      "pt": "Smart TV TCL 43\"",
+      "en": "TCL 43\" Smart TV",
+      "w": 720,
+      "h": 473
+     },
+     {
+      "img": "smart-tv-04",
+      "pt": "Smart TV 4K",
+      "en": "4K Smart TV",
+      "w": 680,
+      "h": 451
+     },
+     {
+      "img": "smart-tv-05",
+      "pt": "Smart TV Samsung QLED",
+      "en": "Samsung QLED Smart TV",
+      "w": 571,
+      "h": 562
+     },
+     {
+      "img": "smart-tv-06",
+      "pt": "Smart TV Google TV",
+      "en": "Google TV Smart TV",
+      "w": 679,
+      "h": 711
+     },
+     {
+      "img": "smart-tv-07",
+      "pt": "Smart TV 32\"",
+      "en": "32\" Smart TV",
+      "w": 720,
+      "h": 698
+     },
+     {
+      "img": "smart-tv-08",
+      "pt": "Smart TV TCL 4K",
+      "en": "TCL 4K Smart TV",
+      "w": 497,
+      "h": 500
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "som-audio",
+  "n": "05",
+  "pt": "Som e Áudio",
+  "en": "Sound and Audio",
+  "hero": "hero-som",
+  "lead_pt": "Som profissional, line array, mesas de mistura, som automóvel, Bluetooth e home theater.",
+  "lead_en": "Professional sound, line array, mixers, car audio, Bluetooth and home theater.",
+  "subs": [
+   {
+    "id": "colunas-activas",
+    "pt": "Colunas activas",
+    "en": "Powered speakers",
+    "dpt": "Colunas amplificadas para eventos, igrejas e instalação.",
+    "den": "Amplified speakers for events, churches and installations.",
+    "pages": [
+     71
+    ],
+    "items": [
+     {
+      "img": "colunas-activas-01",
+      "pt": "Coluna activa profissional",
+      "en": "Professional powered speaker",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "colunas-activas-02",
+      "pt": "Colunas activas com mesa",
+      "en": "Powered speakers with mixer",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "colunas-activas-03",
+      "pt": "Sistema de som com mesa",
+      "en": "Speaker system with mixer",
+      "w": 563,
+      "h": 467
+     },
+     {
+      "img": "colunas-activas-04",
+      "pt": "Conjunto de colunas activas",
+      "en": "Powered speaker set",
+      "w": 589,
+      "h": 400
+     }
+    ]
+   },
+   {
+    "id": "pa-portateis",
+    "pt": "Colunas portáteis de sonorização",
+    "en": "Portable PA speakers",
+    "dpt": "Colunas PA fáceis de transportar.",
+    "den": "Easy-to-carry PA speakers.",
+    "pages": [
+     72
+    ],
+    "items": [
+     {
+      "img": "pa-portateis-01",
+      "pt": "Colunas PA duplas",
+      "en": "Double PA speakers",
+      "w": 639,
+      "h": 639
+     },
+     {
+      "img": "pa-portateis-02",
+      "pt": "Colunas PA de 15 polegadas",
+      "en": "15-inch PA speakers",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "pa-portateis-03",
+      "pt": "Coluna portátil com monitor",
+      "en": "Portable speaker with monitor",
+      "w": 720,
+      "h": 664
+     },
+     {
+      "img": "pa-portateis-04",
+      "pt": "Par de colunas PA",
+      "en": "Pair of PA speakers",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "pa-profissionais",
+    "pt": "Colunas PA profissionais",
+    "en": "Professional PA speakers",
+    "dpt": "Colunas de alta potência para grandes espaços.",
+    "den": "High-power speakers for large venues.",
+    "pages": [
+     73
+    ],
+    "items": [
+     {
+      "img": "pa-profissionais-01",
+      "pt": "Colunas PA profissionais",
+      "en": "Professional PA speakers",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "pa-profissionais-02",
+      "pt": "Colunas PA de grande potência",
+      "en": "High-power PA speakers",
+      "w": 509,
+      "h": 509
+     },
+     {
+      "img": "pa-profissionais-03",
+      "pt": "Sistema PA completo",
+      "en": "Complete PA system",
+      "w": 429,
+      "h": 429
+     },
+     {
+      "img": "pa-profissionais-04",
+      "pt": "Colunas PA amplificadas",
+      "en": "Amplified PA speakers",
+      "w": 720,
+      "h": 674
+     }
+    ]
+   },
+   {
+    "id": "monitores-palco",
+    "pt": "Monitores de palco",
+    "en": "Stage monitors",
+    "dpt": "Retornos, colunas de baixo e amplificadores para músicos.",
+    "den": "Wedges, bass cabinets and amplifiers for musicians.",
+    "pages": [
+     74
+    ],
+    "items": [
+     {
+      "img": "monitores-palco-01",
+      "pt": "Coluna de baixo 4x10",
+      "en": "4x10 bass cabinet",
+      "w": 677,
+      "h": 720
+     },
+     {
+      "img": "monitores-palco-02",
+      "pt": "Subwoofer de palco",
+      "en": "Stage subwoofer",
+      "w": 417,
+      "h": 420
+     },
+     {
+      "img": "monitores-palco-03",
+      "pt": "Monitor de chão",
+      "en": "Floor monitor",
+      "w": 720,
+      "h": 533
+     },
+     {
+      "img": "monitores-palco-04",
+      "pt": "Coluna de baixo",
+      "en": "Bass speaker cabinet",
+      "w": 688,
+      "h": 720
+     },
+     {
+      "img": "monitores-palco-05",
+      "pt": "Amplificador de baixo",
+      "en": "Bass amplifier",
+      "w": 716,
+      "h": 720
+     }
+    ]
+   },
+   {
+    "id": "sistemas-portateis",
+    "pt": "Sistemas portáteis de sonorização",
+    "en": "Portable PA systems",
+    "dpt": "Kits completos com colunas, mesa e microfones.",
+    "den": "Complete kits with speakers, mixer and microphones.",
+    "pages": [
+     75,
+     76
+    ],
+    "items": [
+     {
+      "img": "sistemas-portateis-01",
+      "pt": "Sistema de sonorização com mesa",
+      "en": "PA system with mixer",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "sistemas-portateis-02",
+      "pt": "Colunas com tripé",
+      "en": "Speakers on stands",
+      "w": 540,
+      "h": 720
+     },
+     {
+      "img": "sistemas-portateis-03",
+      "pt": "Kit de sonorização completo",
+      "en": "Complete PA kit",
+      "w": 500,
+      "h": 500
+     }
+    ]
+   },
+   {
+    "id": "reforco-sonoro",
+    "pt": "Reforço sonoro profissional",
+    "en": "Professional sound reinforcement",
+    "dpt": "Sistemas para salas, igrejas e auditórios.",
+    "den": "Systems for halls, churches and auditoriums.",
+    "pages": [
+     77
+    ],
+    "items": [
+     {
+      "img": "reforco-sonoro-01",
+      "pt": "Sistema de colunas de coluna",
+      "en": "Column speaker system",
+      "w": 679,
+      "h": 680
+     },
+     {
+      "img": "reforco-sonoro-02",
+      "pt": "Sistema de reforço sonoro",
+      "en": "Sound reinforcement system",
+      "w": 716,
+      "h": 571
+     }
+    ]
+   },
+   {
+    "id": "som-eventos",
+    "pt": "Som para eventos ao vivo",
+    "en": "Live sound systems",
+    "dpt": "Soluções completas para concertos e festas.",
+    "den": "Complete solutions for concerts and parties.",
+    "pages": [
+     78
+    ],
+    "items": [
+     {
+      "img": "som-eventos-01",
+      "pt": "Sistema de som para eventos",
+      "en": "Event sound system",
+      "w": 500,
+      "h": 370
+     },
+     {
+      "img": "som-eventos-02",
+      "pt": "Kit de som ao vivo completo",
+      "en": "Complete live sound kit",
+      "w": 600,
+      "h": 600
+     }
+    ]
+   },
+   {
+    "id": "line-array",
+    "pt": "Line array",
+    "en": "Line array",
+    "dpt": "Sistemas line array para grandes eventos.",
+    "den": "Line array systems for large events.",
+    "pages": [
+     79,
+     80
+    ],
+    "items": [
+     {
+      "img": "line-array-01",
+      "pt": "Line array com subwoofers",
+      "en": "Line array with subwoofers",
+      "w": 591,
+      "h": 720
+     },
+     {
+      "img": "line-array-02",
+      "pt": "Torre line array",
+      "en": "Line array tower",
+      "w": 429,
+      "h": 720
+     },
+     {
+      "img": "line-array-03",
+      "pt": "Line array suspenso",
+      "en": "Flown line array",
+      "w": 566,
+      "h": 720
+     },
+     {
+      "img": "line-array-04",
+      "pt": "Line array com sub",
+      "en": "Line array with sub",
+      "w": 684,
+      "h": 720
+     },
+     {
+      "img": "line-array-05",
+      "pt": "Line array profissional",
+      "en": "Professional line array",
+      "w": 574,
+      "h": 600
+     },
+     {
+      "img": "line-array-06",
+      "pt": "Módulo line array",
+      "en": "Line array module",
+      "w": 600,
+      "h": 600
+     }
+    ]
+   },
+   {
+    "id": "mesas-amplificadores",
+    "pt": "Mesas de mistura e amplificadores",
+    "en": "Mixers and power amplifiers",
+    "dpt": "Mesas analógicas e digitais, amplificadores de potência.",
+    "den": "Analogue and digital mixers, power amplifiers.",
+    "pages": [
+     81
+    ],
+    "items": [
+     {
+      "img": "mesas-amplificadores-01",
+      "pt": "Mesa de mistura com efeitos",
+      "en": "Mixer with effects",
+      "w": 720,
+      "h": 667
+     },
+     {
+      "img": "mesas-amplificadores-02",
+      "pt": "Mesa de mistura digital",
+      "en": "Digital mixer",
+      "w": 720,
+      "h": 445
+     },
+     {
+      "img": "mesas-amplificadores-03",
+      "pt": "Mesa de mistura de 16 canais",
+      "en": "16-channel mixer",
+      "w": 450,
+      "h": 450
+     },
+     {
+      "img": "mesas-amplificadores-04",
+      "pt": "Amplificadores de potência",
+      "en": "Power amplifiers",
+      "w": 720,
+      "h": 557
+     },
+     {
+      "img": "mesas-amplificadores-05",
+      "pt": "Mesa digital em rack",
+      "en": "Rack digital mixer",
+      "w": 720,
+      "h": 439
+     }
+    ]
+   },
+   {
+    "id": "subwoofers",
+    "pt": "Subwoofers",
+    "en": "Subwoofers",
+    "dpt": "Graves potentes para palco e automóvel.",
+    "den": "Powerful bass for stage and car.",
+    "pages": [
+     82
+    ],
+    "items": [
+     {
+      "img": "subwoofers-01",
+      "pt": "Caixa de graves automóvel",
+      "en": "Car bass box",
+      "w": 500,
+      "h": 500
+     },
+     {
+      "img": "subwoofers-02",
+      "pt": "Kit de som automóvel",
+      "en": "Car audio kit",
+      "w": 460,
+      "h": 468
+     },
+     {
+      "img": "subwoofers-03",
+      "pt": "Subwoofers profissionais",
+      "en": "Professional subwoofers",
+      "w": 679,
+      "h": 704
+     }
+    ]
+   },
+   {
+    "id": "som-auto",
+    "pt": "Amplificadores automóveis",
+    "en": "Car audio amplifiers",
+    "dpt": "Amplificadores para som automóvel.",
+    "den": "Amplifiers for car audio.",
+    "pages": [
+     83
+    ],
+    "items": [
+     {
+      "img": "som-auto-01",
+      "pt": "Amplificador Kenwood",
+      "en": "Kenwood amplifier",
+      "w": 480,
+      "h": 480
+     },
+     {
+      "img": "som-auto-02",
+      "pt": "Amplificador automóvel",
+      "en": "Car amplifier",
+      "w": 480,
+      "h": 480
+     },
+     {
+      "img": "som-auto-03",
+      "pt": "Amplificador compacto",
+      "en": "Compact amplifier",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "som-auto-04",
+      "pt": "Amplificador Boss",
+      "en": "Boss amplifier",
+      "w": 493,
+      "h": 487
+     },
+     {
+      "img": "som-auto-05",
+      "pt": "Amplificador Taramps",
+      "en": "Taramps amplifier",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "som-auto-06",
+      "pt": "Amplificador de 4 canais",
+      "en": "4-channel amplifier",
+      "w": 612,
+      "h": 483
+     }
+    ]
+   },
+   {
+    "id": "bluetooth-festa",
+    "pt": "Colunas Bluetooth de festa",
+    "en": "Bluetooth party speakers",
+    "dpt": "Colunas com luzes LED, karaoke e muita potência.",
+    "den": "Speakers with LED lights, karaoke and big power.",
+    "pages": [
+     84,
+     85,
+     86
+    ],
+    "items": [
+     {
+      "img": "bluetooth-festa-01",
+      "pt": "JBL PartyBox",
+      "en": "JBL PartyBox",
+      "w": 504,
+      "h": 720
+     },
+     {
+      "img": "bluetooth-festa-02",
+      "pt": "Sistema portátil com mesa",
+      "en": "Portable system with mixer",
+      "w": 720,
+      "h": 669
+     },
+     {
+      "img": "bluetooth-festa-03",
+      "pt": "Coluna de festa com karaoke",
+      "en": "Party speaker with karaoke",
+      "w": 600,
+      "h": 600
+     },
+     {
+      "img": "bluetooth-festa-04",
+      "pt": "JBL Boombox",
+      "en": "JBL Boombox",
+      "w": 710,
+      "h": 720
+     },
+     {
+      "img": "bluetooth-festa-05",
+      "pt": "JBL Clip",
+      "en": "JBL Clip",
+      "w": 695,
+      "h": 720
+     },
+     {
+      "img": "bluetooth-festa-06",
+      "pt": "Colunas Bluetooth JBL Flip",
+      "en": "JBL Flip Bluetooth speakers",
+      "w": 582,
+      "h": 433
+     }
+    ]
+   },
+   {
+    "id": "bluetooth-portateis",
+    "pt": "Colunas Bluetooth portáteis",
+    "en": "Portable Bluetooth speakers",
+    "dpt": "Compactas, resistentes e fáceis de levar.",
+    "den": "Compact, rugged and easy to carry.",
+    "pages": [
+     90
+    ],
+    "items": [
+     {
+      "img": "bluetooth-portateis-01",
+      "pt": "JBL Xtreme",
+      "en": "JBL Xtreme",
+      "w": 720,
+      "h": 628
+     },
+     {
+      "img": "bluetooth-portateis-02",
+      "pt": "Coluna Bluetooth com luzes",
+      "en": "Bluetooth speaker with lights",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "bluetooth-portateis-03",
+      "pt": "Coluna Bluetooth potente",
+      "en": "Powerful Bluetooth speaker",
+      "w": 576,
+      "h": 720
+     },
+     {
+      "img": "bluetooth-portateis-04",
+      "pt": "Coluna de karaoke com microfone",
+      "en": "Karaoke speaker with microphone",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "bluetooth-portateis-05",
+      "pt": "Coluna Bluetooth cilíndrica",
+      "en": "Cylindrical Bluetooth speaker",
+      "w": 435,
+      "h": 720
+     },
+     {
+      "img": "bluetooth-portateis-06",
+      "pt": "Colunas inteligentes compactas",
+      "en": "Compact smart speakers",
+      "w": 703,
+      "h": 682
+     }
+    ]
+   },
+   {
+    "id": "audio-residencial",
+    "pt": "Áudio residencial",
+    "en": "Home audio",
+    "dpt": "Micro sistemas e sistemas 2.1 e 5.1.",
+    "den": "Micro systems and 2.1 and 5.1 systems.",
+    "pages": [
+     87
+    ],
+    "items": [
+     {
+      "img": "audio-residencial-01",
+      "pt": "Micro sistema de som",
+      "en": "Micro hi-fi system",
+      "w": 720,
+      "h": 648
+     },
+     {
+      "img": "audio-residencial-02",
+      "pt": "Sistema 2.1 com luzes",
+      "en": "2.1 system with lights",
+      "w": 720,
+      "h": 543
+     },
+     {
+      "img": "audio-residencial-03",
+      "pt": "Sistema 5.1 compacto",
+      "en": "Compact 5.1 system",
+      "w": 720,
+      "h": 679
+     },
+     {
+      "img": "audio-residencial-04",
+      "pt": "Sistema de som multimédia",
+      "en": "Multimedia speaker system",
+      "w": 720,
+      "h": 688
+     },
+     {
+      "img": "audio-residencial-05",
+      "pt": "Sistema 2.1 multimédia",
+      "en": "2.1 multimedia system",
+      "w": 720,
+      "h": 544
+     },
+     {
+      "img": "audio-residencial-06",
+      "pt": "Sistema 5.1 com subwoofer",
+      "en": "5.1 system with subwoofer",
+      "w": 450,
+      "h": 438
+     }
+    ]
+   },
+   {
+    "id": "home-theater",
+    "pt": "Home theater",
+    "en": "Home theater",
+    "dpt": "Sistemas de cinema em casa com colunas de torre.",
+    "den": "Home cinema systems with tower speakers.",
+    "pages": [
+     88
+    ],
+    "items": [
+     {
+      "img": "home-theater-01",
+      "pt": "Home theater 5.1",
+      "en": "5.1 home theater",
+      "w": 720,
+      "h": 585
+     },
+     {
+      "img": "home-theater-02",
+      "pt": "Home theater com torres",
+      "en": "Home theater with towers",
+      "w": 491,
+      "h": 333
+     },
+     {
+      "img": "home-theater-03",
+      "pt": "Home theater com soundbar",
+      "en": "Home theater with soundbar",
+      "w": 720,
+      "h": 666
+     }
+    ]
+   },
+   {
+    "id": "soundbars",
+    "pt": "Soundbars",
+    "en": "Soundbars",
+    "dpt": "Barras de som com e sem subwoofer.",
+    "den": "Soundbars with and without subwoofer.",
+    "pages": [
+     89
+    ],
+    "items": [
+     {
+      "img": "soundbars-01",
+      "pt": "Soundbar com subwoofer",
+      "en": "Soundbar with subwoofer",
+      "w": 320,
+      "h": 229
+     },
+     {
+      "img": "soundbars-02",
+      "pt": "Soundbar RGB",
+      "en": "RGB soundbar",
+      "w": 720,
+      "h": 576
+     },
+     {
+      "img": "soundbars-03",
+      "pt": "Soundbar premium",
+      "en": "Premium soundbar",
+      "w": 720,
+      "h": 651
+     },
+     {
+      "img": "soundbars-04",
+      "pt": "Soundbar compacta",
+      "en": "Compact soundbar",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "servicos-electricos",
+  "n": "06",
+  "pt": "Serviços Eléctricos",
+  "en": "Electrical Services",
+  "hero": "hero-electrico",
+  "lead_pt": "Instalações eléctricas, energia solar e equipamento eléctrico, com a experiência da Charlton Electrical.",
+  "lead_en": "Electrical installations, solar power and electrical equipment, with Charlton Electrical’s experience.",
+  "subs": [
+   {
+    "id": "equipamento-electrico",
+    "pt": "Equipamento eléctrico",
+    "en": "Electrical equipment",
+    "dpt": "Contadores inteligentes, cabos, disjuntores, transformadores e protecção contra surtos.",
+    "den": "Smart meters, cables, breakers, transformers and surge protection.",
+    "pages": [
+     94
+    ],
+    "items": [
+     {
+      "img": "equipamento-electrico-01",
+      "pt": "Transformador a óleo",
+      "en": "Oil-cooled transformer",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "equipamento-electrico-02",
+      "pt": "Contador inteligente de energia",
+      "en": "Smart power meter",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "equipamento-electrico-03",
+      "pt": "Cabos eléctricos",
+      "en": "Electrical cables",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "equipamento-electrico-04",
+      "pt": "Disjuntor de caixa moldada",
+      "en": "Moulded case circuit breaker",
+      "w": 640,
+      "h": 720
+     },
+     {
+      "img": "equipamento-electrico-05",
+      "pt": "Seccionador",
+      "en": "Isolator switch",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "equipamento-electrico-06",
+      "pt": "Protecção contra surtos",
+      "en": "Surge protection devices",
+      "w": 500,
+      "h": 500
+     }
+    ]
+   },
+   {
+    "id": "solar-automacao",
+    "pt": "Energia solar, iluminação e automação",
+    "en": "Solar, lighting and automation",
+    "dpt": "Kits solares, iluminação LED, quadros e painéis de controlo, terminais.",
+    "den": "Solar kits, LED lighting, distribution boards, control panels and terminals.",
+    "pages": [
+     95
+    ],
+    "items": [
+     {
+      "img": "solar-automacao-01",
+      "pt": "Iluminação pública solar LED",
+      "en": "Solar LED street lights",
+      "w": 655,
+      "h": 654
+     },
+     {
+      "img": "solar-automacao-02",
+      "pt": "Quadro de distribuição",
+      "en": "Distribution board",
+      "w": 720,
+      "h": 576
+     },
+     {
+      "img": "solar-automacao-03",
+      "pt": "Painel de controlo industrial",
+      "en": "Industrial control panel",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "solar-automacao-04",
+      "pt": "Terminais e conectores",
+      "en": "Terminals and connectors",
+      "w": 720,
+      "h": 720
+     },
+     {
+      "img": "solar-automacao-05",
+      "pt": "Kit de energia solar",
+      "en": "Solar power kit",
+      "w": 720,
+      "h": 720
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+p18_06|Colete táctico preto|Black tactical vest
+p18_02|Colete porta-placas multicam|Multicam plate carrier
+p18_08|Capa de chuva verde|Green raincoat
+p18_07|Poncho impermeável|Waterproof poncho
+p18_09|Poncho camuflado|Camouflage poncho
+p19_01|Máscara táctica com óculos|Tactical goggle mask
+p19_06|Máscara táctica espelhada|Mirrored tactical mask
+p19_05|Máscara antigás|Gas mask
+p19_10|Máscara antigás com filtro|Gas mask with filter
+p19_07|Meia-máscara em rede|Mesh half mask
+p19_11|Máscara de tecido camuflada|Camouflage fabric mask
+p19_02|Máscara com filtro|Filter mask
+p19_04|Rádio portátil|Handheld radio
+p19_13|Rádio profissional|Professional radio
+p19_09|Par de rádios portáteis|Pair of handheld radios
+p19_14|Rádio com bolsa táctica|Radio with tactical pouch
+p19_12|Lanterna táctica longa|Long tactical flashlight
+p19_08|Lanterna LED|LED flashlight
+p19_03|Holofote recarregável|Rechargeable spotlight
+p20_01|Rede mosquiteira de campo|Field mosquito net
+p20_04|Rede mosquiteira para cama|Bed mosquito net
+p20_05|Cama de campanha com rede|Camp bed with net
+p20_02|Rede mosquiteira dupla|Double mosquito net
+p20_03|Cama de campanha|Camp bed
+p20_06|Base de cama metálica|Metal bed base
+p21_02|Botas militares de cano alto|High military boots
+p21_04|Botas de selva|Jungle boots
+p21_05|Botas tácticas pretas|Black tactical boots
+p21_01|Botas de trabalho|Work boots
+p21_03|Botas camufladas|Camouflage boots
+p22_09|Panela de ferro de três pés|Three-legged cast iron pot
+p22_10|Pratos de alumínio|Aluminium plates
+p22_06|Panela industrial de alumínio|Industrial aluminium pot
+p22_04|Conjunto de marmitas|Mess tin set
+p22_11|Bandejas de refeição em inox|Stainless steel meal trays
+p22_02|Canecas em inox|Stainless steel mugs
+p22_03|Marmita de andares|Stacked food carrier
+p22_01|Caixas de comida em inox|Stainless steel food boxes
+p22_05|Faqueiro com suporte|Cutlery set with stand
+p22_07|Fogão a gás de duas bocas|Two-burner gas stove
+p22_08|Fogão industrial a gás|Industrial gas stove
+p25_01|Carrinho de mão|Wheelbarrow
+p25_02|Pá e picareta|Shovel and pickaxe
+p25_03|Nível de bolha|Spirit level
+p25_04|Colheres de pedreiro|Masonry trowels
+p25_05|Enxada|Hoe
+p25_06|Marreta|Sledgehammer
+p26_01|Fita métrica|Measuring tape
+p26_04|Fita métrica com laser|Laser measuring tape
+p26_06|Protectores auriculares|Ear defenders
+p26_02|Rolo de plástico preto|Black plastic sheeting
+p26_05|Alicate universal|Combination pliers
+p26_07|Luvas de trabalho|Work gloves
+p26_08|Balde metálico|Metal bucket
+p26_03|Mangueira de jardim|Garden hose
+p27_02|Contentor IBC 1000 L|1000 L IBC container
+p27_01|Bidões plásticos|Plastic drums
+p27_04|Galochas de trabalho|Work gumboots
+p27_03|Capacete de segurança|Safety helmet
+p27_05|Coletes refletores|Reflective vests
+p28_02|Serra circular a bateria|Cordless circular saw
+p28_01|Berbequim eléctrico|Electric drill
+p28_03|Martelo demolidor|Demolition hammer
+p28_04|Máquina de soldar|Welding machine
+p28_05|Lavadora de alta pressão|Pressure washer
+p28_06|Enrolador de extensão|Cable reel extension
+p29_01|Motobomba|Water pump
+p29_02|Gerador a gasolina|Petrol generator
+p29_03|Gerador portátil|Portable generator
+p29_04|Gerador de reboque|Trailer generator

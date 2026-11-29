@@ -1,0 +1,70 @@
+p41_04|Computador all-in-one|All-in-one computer
+p41_09|Computador gaming|Gaming computer
+p41_07|Computador de alto desempenho|High-performance desktop
+p41_05|iMac|iMac
+p41_08|Kit computador e monitor|Desktop and monitor kit
+p41_06|Computador de escritório|Office desktop
+p42_01|Portátil convertível|Convertible laptop
+p42_02|Portátil ultrafino|Ultra-thin laptop
+p42_03|Portátil Lenovo|Lenovo laptop
+p42_04|Portátil prateado|Silver laptop
+p42_05|MacBook|MacBook
+p42_07|Portátil LG|LG laptop
+p42_06|Portátil Windows|Windows laptop
+p43_06|Monitor LED|LED monitor
+p43_07|Monitor ultra-wide|Ultra-wide monitor
+p43_01|Monitor profissional|Professional monitor
+p43_08|Teclado sem fios|Wireless keyboard
+p43_05|Teclado e rato|Keyboard and mouse
+p43_09|Teclado mecânico|Mechanical keyboard
+p43_02|Rato com fio|Wired mouse
+p43_03|Rato sem fios|Wireless mouse
+p43_04|Rato ergonómico|Ergonomic mouse
+p44_01|Colunas de computador Bose|Bose computer speakers
+p44_02|Colunas de secretária|Desktop speakers
+p44_03|Colunas USB|USB speakers
+p44_04|Webcam Full HD|Full HD webcam
+p44_05|Webcam compacta|Compact webcam
+p44_06|Webcam 4K|4K webcam
+p44_07|Projector multimédia|Multimedia projector
+p44_09|Projector profissional|Professional projector
+p44_08|Projector de escritório|Office projector
+p44_12|Router Wi-Fi|Wi-Fi router
+p44_10|Router TP-Link|TP-Link router
+p44_11|Router gaming|Gaming router
+p47_02|Frigorífico side-by-side preto|Black side-by-side fridge
+p47_05|Frigorífico de portas francesas|French door fridge
+p47_01|Frigorífico inox de portas francesas|Stainless French door fridge
+p47_06|Frigorífico side-by-side inox|Stainless side-by-side fridge
+p47_03|Frigorífico combinado preto|Black fridge-freezer
+p47_04|Frigorífico combinado inox|Stainless fridge-freezer
+p48_01|Arca congeladora horizontal|Chest freezer
+p48_02|Arca congeladora dupla|Double chest freezer
+p48_04|Arca congeladora pequena|Small chest freezer
+p48_03|Arca congeladora grande|Large chest freezer
+p48_05|Arca com portas de vidro|Glass-top chest freezer
+p49_06|Placa mista vitrocerâmica e gás|Mixed ceramic and gas hob
+p49_01|Placa de indução|Induction hob
+p49_05|Placa a gás em vidro|Glass gas hob
+p49_02|Placa mista indução e gás|Mixed induction and gas hob
+p49_04|Placa a gás inox|Stainless gas hob
+p49_03|Placa a gás de duas bocas|Two-burner gas hob
+p50_02|Fogão de 6 bocas preto|Black 6-burner cooker
+p50_01|Fogão profissional inox|Professional stainless cooker
+p50_03|Fogão de 4 bocas|4-burner cooker
+p50_04|Fogão misto de 6 bocas|6-burner hybrid cooker
+p51_02|Forno de encastre preto|Black built-in oven
+p51_01|Forno multifunções|Multifunction oven
+p51_03|Forno de encastre inox|Stainless built-in oven
+p51_05|Forno duplo de encastre|Double built-in oven
+p51_04|Forno compacto|Compact oven
+p52_02|Micro-ondas preto|Black microwave
+p52_03|Micro-ondas com grelhador|Microwave with grill
+p52_01|Micro-ondas digital|Digital microwave
+p52_04|Micro-ondas espelhado|Mirror-finish microwave
+p53_01|Liquidificador|Blender
+p53_03|Liquidificador profissional|Professional blender
+p53_04|Liquidificador Philips|Philips blender
+p53_02|Liquidificador com moinho|Blender with grinder
+p53_06|Liquidificador de vidro|Glass blender
+p53_05|Liquidificador inox|Stainless blender

@@ -1,0 +1,70 @@
+p68_05|Smart TV TCL 4K|TCL 4K Smart TV
+p71_01|Coluna activa profissional|Professional powered speaker
+p71_02|Colunas activas com mesa|Powered speakers with mixer
+p71_03|Sistema de som com mesa|Speaker system with mixer
+p71_04|Conjunto de colunas activas|Powered speaker set
+p72_01|Colunas PA duplas|Double PA speakers
+p72_02|Colunas PA de 15 polegadas|15-inch PA speakers
+p72_04|Coluna portátil com monitor|Portable speaker with monitor
+p72_03|Par de colunas PA|Pair of PA speakers
+p73_01|Colunas PA profissionais|Professional PA speakers
+p73_02|Colunas PA de grande potência|High-power PA speakers
+p73_03|Sistema PA completo|Complete PA system
+p73_04|Colunas PA amplificadas|Amplified PA speakers
+p74_02|Coluna de baixo 4x10|4x10 bass cabinet
+p74_01|Subwoofer de palco|Stage subwoofer
+p74_03|Monitor de chão|Floor monitor
+p74_05|Coluna de baixo|Bass speaker cabinet
+p74_04|Amplificador de baixo|Bass amplifier
+p75_01|Sistema de sonorização com mesa|PA system with mixer
+p75_02|Colunas com tripé|Speakers on stands
+p76_01|Kit de sonorização completo|Complete PA kit
+p77_01|Sistema de colunas de coluna|Column speaker system
+p77_02|Sistema de reforço sonoro|Sound reinforcement system
+p78_01|Sistema de som para eventos|Event sound system
+p78_02|Kit de som ao vivo completo|Complete live sound kit
+p79_02|Line array com subwoofers|Line array with subwoofers
+p79_01|Torre line array|Line array tower
+p80_01|Line array suspenso|Flown line array
+p80_03|Line array com sub|Line array with sub
+p80_02|Line array profissional|Professional line array
+p80_04|Módulo line array|Line array module
+p81_02|Mesa de mistura com efeitos|Mixer with effects
+p81_04|Mesa de mistura digital|Digital mixer
+p81_03|Mesa de mistura de 16 canais|16-channel mixer
+p81_05|Amplificadores de potência|Power amplifiers
+p81_01|Mesa digital em rack|Rack digital mixer
+p82_03|Caixa de graves automóvel|Car bass box
+p82_01|Kit de som automóvel|Car audio kit
+p82_02|Subwoofers profissionais|Professional subwoofers
+p83_01|Amplificador Kenwood|Kenwood amplifier
+p83_02|Amplificador automóvel|Car amplifier
+p83_03|Amplificador compacto|Compact amplifier
+p83_04|Amplificador Boss|Boss amplifier
+p83_06|Amplificador Taramps|Taramps amplifier
+p83_05|Amplificador de 4 canais|4-channel amplifier
+p84_01|-|-
+p85_02|JBL PartyBox|JBL PartyBox
+p85_01|Sistema portátil com mesa|Portable system with mixer
+p86_03|Coluna de festa com karaoke|Party speaker with karaoke
+p86_02|JBL Boombox|JBL Boombox
+p86_04|JBL Clip|JBL Clip
+p86_01|Colunas Bluetooth JBL Flip|JBL Flip Bluetooth speakers
+p87_01|Micro sistema de som|Micro hi-fi system
+p87_02|Sistema 2.1 com luzes|2.1 system with lights
+p87_06|Sistema 5.1 compacto|Compact 5.1 system
+p87_05|Sistema de som multimédia|Multimedia speaker system
+p87_03|Sistema 2.1 multimédia|2.1 multimedia system
+p87_04|Sistema 5.1 com subwoofer|5.1 system with subwoofer
+p88_01|Home theater 5.1|5.1 home theater
+p88_03|Home theater com torres|Home theater with towers
+p88_02|Home theater com soundbar|Home theater with soundbar
+p89_04|Soundbar com subwoofer|Soundbar with subwoofer
+p89_03|Soundbar RGB|RGB soundbar
+p89_01|Soundbar premium|Premium soundbar
+p89_02|Soundbar compacta|Compact soundbar
+p90_02|JBL Xtreme|JBL Xtreme
+p90_01|Coluna Bluetooth com luzes|Bluetooth speaker with lights
+p90_04|Coluna Bluetooth potente|Powerful Bluetooth speaker
+p90_05|Coluna de karaoke com microfone|Karaoke speaker with microphone
+p90_03|Coluna Bluetooth cilíndrica|Cylindrical Bluetooth speaker

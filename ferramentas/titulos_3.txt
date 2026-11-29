@@ -1,0 +1,70 @@
+p29_05|Gerador diesel insonorizado|Silent diesel generator
+p30_03|Andaime metálico|Steel scaffolding
+p30_02|Escadote de fibra|Fibreglass stepladder
+p30_01|Escada extensível|Extension ladder
+p33_05|Secretária executiva com retorno|Executive desk with return
+p33_06|Secretária em L|L-shaped desk
+p33_08|Secretária branca em L|White L-shaped desk
+p33_02|Secretária de canto cinzenta|Grey corner desk
+p33_04|Posto de trabalho duplo|Double workstation
+p33_01|Secretária de direcção|Director's desk
+p33_03|Secretária com bloco de gavetas|Desk with drawer unit
+p33_07|Secretária operativa|Operator desk
+p33_09|Secretária compacta|Compact desk
+p34_04|Cadeira executiva em pele|Leather executive chair
+p34_02|Cadeira de direcção|Director's chair
+p34_01|Cadeira de presidente|President chair
+p34_05|Cadeira operativa estofada|Upholstered task chair
+p34_08|Cadeira ergonómica em rede|Ergonomic mesh chair
+p34_07|Cadeira executiva com braços|Executive chair with arms
+p34_03|Cadeira de visita|Visitor chair
+p34_06|Cadeira de visita em madeira|Wooden visitor chair
+p34_09|Cadeira de conferência|Conference chair
+p35_01|Armário alto com portas|Tall cabinet with doors
+p35_04|Estante com armário|Bookcase with cabinet
+p35_07|Estantes de escritório|Office bookcases
+p35_02|Aparador baixo|Low credenza
+p35_05|Módulo de arrumação|Storage unit
+p35_08|Estante metálica|Metal shelving
+p35_03|Arquivador de gavetas|Filing cabinet
+p35_09|Armário de portas de correr|Sliding door cabinet
+p35_06|Armário metálico preto|Black steel cabinet
+p36_02|Mesa de reunião|Meeting table
+p36_01|Mesa de reunião de design|Designer meeting table
+p36_04|Mesa de reunião rectangular|Rectangular meeting table
+p36_07|Mesas de conferência grandes|Large conference tables
+p36_05|Mesa em vidro|Glass table
+p36_03|Bancada colaborativa com divisórias|Bench desk with screens
+p36_06|Bancada de trabalho partilhada|Shared bench desk
+p37_07|Recepção completa|Complete reception area
+p37_06|Balcão de recepção|Reception counter
+p37_03|Balcão de recepção curvo|Curved reception desk
+p37_05|Balcão de recepção cinzento|Grey reception desk
+p37_04|Balcão de recepção em madeira|Wooden reception desk
+p37_02|Balcão de recepção moderno|Modern reception desk
+p37_01|Balcão de recepção branco e madeira|White and wood reception desk
+p38_02|Cacifos metálicos|Metal lockers
+p38_01|Cacifos de 8 portas|8-door lockers
+p38_05|Cofre forte|Strongroom safe
+p38_04|Cofre à prova de fogo|Fireproof safe
+p38_03|Cofre digital|Digital safe
+p39_09|Organizadores de secretária|Desk organisers
+p39_01|Pastas de arquivo|Lever arch files
+p39_06|Agrafador e furador|Stapler and punch
+p39_02|Candeeiro articulado|Adjustable desk lamp
+p39_04|Candeeiro de secretária|Desk lamp
+p39_07|Quadro branco móvel|Mobile whiteboard
+p39_03|Caixote do lixo com pedal|Pedal bin
+p39_05|Cesto de papéis em rede|Mesh waste bin
+p39_08|Suporte de fita-cola|Tape dispenser
+p40_01|Destruidora de papel|Paper shredder
+p40_07|Impressora multifunções laser|Laser multifunction printer
+p40_04|Fotocopiadora profissional|Professional photocopier
+p40_02|Multifunções jacto de tinta|Inkjet multifunction
+p40_05|Impressora de tanque de tinta|Ink tank printer
+p40_08|Impressora compacta|Compact printer
+p40_03|Multifunções a cores|Colour multifunction
+p40_06|Impressora doméstica|Home printer
+p41_01|Computador de secretária|Desktop computer
+p41_02|Computador com monitor|Desktop with monitor
+p41_03|Computador empresarial|Business desktop

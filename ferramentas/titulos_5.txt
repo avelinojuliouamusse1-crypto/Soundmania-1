@@ -1,0 +1,70 @@
+p54_01|Batedeira planetária|Stand mixer
+p54_03|Batedeira com taça|Mixer with bowl
+p54_02|Varinha mágica com acessórios|Hand blender set
+p54_04|Batedeira de mão|Hand mixer
+p55_01|Máquina de café expresso inox|Stainless espresso machine
+p55_06|Máquina de café expresso|Espresso machine
+p55_02|Cafeteira eléctrica|Electric coffee maker
+p55_05|Cafeteira compacta|Compact coffee maker
+p55_03|Cafeteira inox|Stainless coffee maker
+p55_04|Cafeteira de filtro|Filter coffee maker
+p56_03|Grelhador de sanduíches|Sandwich grill
+p56_01|Sanduicheira e waffles|Sandwich and waffle maker
+p56_05|Torradeira preta|Black toaster
+p56_04|Torradeira inox clássica|Classic stainless toaster
+p56_02|Torradeira moderna|Modern toaster
+p57_01|Chaleira eléctrica inox|Stainless electric kettle
+p57_04|Chaleira inox escovado|Brushed steel kettle
+p57_05|Chaleira preta|Black kettle
+p57_02|Chaleira com luz|Illuminated kettle
+p57_03|Chaleira com visor|Kettle with water window
+p57_06|Chaleira clássica|Classic kettle
+p58_01|Cuba dupla inox|Double stainless sink
+p58_05|Cuba preta com escorredor|Black sink with drainer
+p58_06|Cuba dupla com torneira|Double sink with tap
+p58_02|Cuba dupla preta|Black double sink
+p58_03|Cuba dupla com acessórios|Double sink with accessories
+p58_04|Cuba simples preta|Single black sink
+p59_01|Máquina de lavar loiça compacta|Compact dishwasher
+p59_03|Máquina de lavar loiça inox|Stainless dishwasher
+p59_02|Máquina de lavar loiça aberta|Dishwasher open view
+p59_04|Máquina de lavar loiça|Dishwasher
+p60_01|Máquina de lavar roupa frontal|Front-load washing machine
+p60_03|Máquina de lavar e secar|Washer dryer
+p60_06|Máquina de lavar cinzenta|Grey washing machine
+p60_05|Máquina de secar roupa|Tumble dryer
+p60_02|Máquina de carga superior|Top-load washing machine
+p60_04|Máquina de lavar industrial|Commercial washing machine
+p61_01|Aspirador vermelho|Red vacuum cleaner
+p61_03|Aspirador sem saco|Bagless vacuum cleaner
+p61_04|Aspirador compacto|Compact vacuum cleaner
+p61_02|Aspirador de trenó|Cylinder vacuum cleaner
+p62_01|Ferro a vapor branco|White steam iron
+p62_03|Ferro a vapor|Steam iron
+p62_02|Estação de engomar|Steam generator iron
+p62_04|Ferro seco|Dry iron
+p63_01|Ar condicionado split LG|LG split air conditioner
+p63_03|Ar condicionado split Gree|Gree split air conditioner
+p63_02|Ar condicionado inverter|Inverter air conditioner
+p63_04|Ar condicionado split|Split air conditioner
+p64_01|Ar condicionado multi-split|Multi-split air conditioner
+p64_02|Ar condicionado de tecto|Ceiling air conditioner
+p64_03|Ar condicionado de coluna|Floor-standing air conditioner
+p64_04|Ar condicionado cassete|Cassette air conditioner
+p65_01|Ar condicionado portátil|Portable air conditioner
+p65_03|Ar condicionado portátil compacto|Compact portable air conditioner
+p65_02|Climatizador evaporativo|Evaporative air cooler
+p65_04|Desumidificador|Dehumidifier
+p66_01|Ventoinha de pé|Standing fan
+p66_04|Ventoinha industrial|Industrial fan
+p66_02|Ventoinha de mesa|Desk fan
+p66_05|Ventoinha de mesa preta|Black desk fan
+p66_03|Ventoinha de parede|Wall fan
+p66_06|Ventoinha de parede com comando|Wall fan with remote
+p67_01|Smart TV Samsung 75"|Samsung 75" Smart TV
+p67_02|Smart TV LG 65"|LG 65" Smart TV
+p67_03|Smart TV TCL 43"|TCL 43" Smart TV
+p68_04|Smart TV 4K|4K Smart TV
+p68_03|Smart TV Samsung QLED|Samsung QLED Smart TV
+p68_02|Smart TV Google TV|Google TV Smart TV
+p68_01|Smart TV 32"|32" Smart TV

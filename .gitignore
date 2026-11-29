@@ -1,0 +1,23 @@
+# Segredos e configurações locais (nunca enviar)
+.env
+.env.*
+*.key
+*.pem
+.claude/
+.vscode/
+.idea/
+
+# Pacotes gerados (recriados a partir de site/)
+*.zip
+*.rar
+SoundMania-site-para-Netlify/
+
+# Ficheiros temporários
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Rascunho interno (não faz parte do projecto)
+MENSAGEM-PARA-DESENVOLVEDOR.txt

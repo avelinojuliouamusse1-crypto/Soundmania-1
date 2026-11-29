@@ -1,0 +1,70 @@
+p09_02|Camisa de farda de manga curta|Short-sleeve uniform shirt
+p09_01|Camisa táctica preta|Black tactical shirt
+p09_04|Camisas de farda em várias cores|Uniform shirts in several colours
+p09_03|Camisa de serviço azul-clara|Light blue service shirt
+p10_04|Casacos Security com capuz|Hooded Security jackets
+p10_05|Colete multibolsos preto|Black multi-pocket vest
+p10_02|Camisola Security com capuz|Security hoodie
+p10_03|Casaco Security de inverno|Winter Security jacket
+p10_01|Casaco corta-vento Security|Security windbreaker
+p11_01|Conjunto táctico preto|Black tactical set
+p11_02|Farda azul-marinho|Navy blue uniform
+p11_04|Farda de segurança cinzenta|Grey security uniform
+p11_03|Farda caqui|Khaki uniform
+p12_02|Equipamento de bombeiro|Firefighter gear
+p12_03|Camisas de alta visibilidade|High-visibility shirts
+p12_04|Camisa com faixas refletoras|Shirt with reflective strips
+p12_01|Camisa de trabalho com refletor|Work shirt with reflectors
+p12_05|Bata de trabalho verde|Green work coat
+p12_06|Bata de trabalho azul|Blue work coat
+p12_07|Coletes de identificação coloridos|Coloured ID vests
+p13_02|Fardas de trabalho bicolores|Two-tone work uniforms
+p13_01|Fato de trabalho refletor azul|Blue reflective work suit
+p13_03|Fato-macaco azul-marinho|Navy coverall
+p13_04|Fato-macaco cinzento|Grey coverall
+p14_03|Sapatos de segurança|Safety shoes
+p14_02|Botas de segurança|Safety boots
+p14_01|Galochas de borracha|Rubber gumboots
+p14_04|Luvas de soldador|Welding gloves
+p14_05|Luvas de borracha|Rubber gloves
+p14_06|Máscara respiratória|Respirator mask
+p14_07|Viseira de protecção facial|Face shield
+p14_08|Protectores auriculares|Ear defenders
+p15_09|Camisola camuflada|Camouflage sweater
+p15_01|Farda de combate camuflada|Camouflage combat uniform
+p15_08|Casaco camuflado|Camouflage jacket
+p15_06|T-shirt camuflada|Camouflage T-shirt
+p15_07|T-shirts tácticas lisas|Plain tactical T-shirts
+p15_02|Conjunto táctico multicam|Multicam tactical set
+p15_04|Calças camufladas|Camouflage trousers
+p15_05|Calças camufladas justas|Slim camouflage trousers
+p15_03|Calças de combate camufladas|Camouflage combat trousers
+p16_04|Mochila de campanha|Field backpack
+p16_01|Mochila táctica verde|Green tactical backpack
+p16_03|Mochila táctica multicam|Multicam tactical backpack
+p16_02|Bolsa de primeiros socorros|First aid pouch
+p16_05|Kit de ferramentas táctico|Tactical tool kit
+p16_06|Talheres de campanha dobráveis|Folding field cutlery
+p16_09|Cantil com bolsa|Canteen with pouch
+p16_08|Garrafa térmica camuflada|Camouflage flask
+p16_07|Talheres de campanha|Field cutlery set
+p16_11|Baioneta com bainha|Bayonet with sheath
+p16_10|Canivete táctico|Tactical folding knife
+p16_12|Faca táctica preta|Black tactical knife
+p16_13|Faca de mato|Survival knife
+p17_01|Boné e balaclava camuflados|Camo cap and balaclava
+p17_02|Capacete camuflado|Camouflage helmet
+p17_12|Boné de patrulha|Patrol cap
+p17_10|Luvas tácticas sem dedos|Fingerless tactical gloves
+p17_04|Luvas tácticas verdes|Green tactical gloves
+p17_07|Luvas tácticas pretas|Black tactical gloves
+p17_09|Cinto táctico|Tactical belt
+p17_03|Cintos de lona|Canvas belts
+p17_06|Cintos em várias cores|Belts in several colours
+p17_05|Joelheiras e cotoveleiras|Knee and elbow pads
+p17_08|Joelheiras pretas|Black knee pads
+p17_11|Bastão policial|Police baton
+p18_03|Colete táctico modular|Modular tactical vest
+p18_05|Colete balístico Sheriff|Sheriff ballistic vest
+p18_01|Colete porta-placas|Plate carrier vest
+p18_04|Colete balístico|Ballistic vest

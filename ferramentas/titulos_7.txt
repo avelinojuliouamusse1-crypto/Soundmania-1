@@ -1,0 +1,12 @@
+p90_06|Colunas inteligentes compactas|Compact smart speakers
+p94_02|Transformador a óleo|Oil-cooled transformer
+p94_01|Contador inteligente de energia|Smart power meter
+p94_03|Cabos eléctricos|Electrical cables
+p94_04|Disjuntor de caixa moldada|Moulded case circuit breaker
+p94_05|Seccionador|Isolator switch
+p94_06|Protecção contra surtos|Surge protection devices
+p95_01|Iluminação pública solar LED|Solar LED street lights
+p95_02|Quadro de distribuição|Distribution board
+p95_03|Painel de controlo industrial|Industrial control panel
+p95_04|Terminais e conectores|Terminals and connectors
+p95_05|Kit de energia solar|Solar power kit
